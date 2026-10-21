@@ -557,6 +557,23 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
 
 .route{margin:24px 0 0;padding:0;list-style:none;position:relative}
 .stop{display:grid;grid-template-columns:3.1rem 26px 1fr;gap:0 13px}
+.at.free{font-family:var(--sans);font-size:11px;font-weight:600;color:var(--cream-faint);letter-spacing:.02em}
+.optlead{margin:0 0 9px;font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--c)}
+.ocard{background:var(--sunk);border:1.5px solid var(--rule);border-radius:14px;margin-bottom:8px}
+.ocard:last-child{margin-bottom:0}
+.ocard>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;
+  padding:10px 13px;font-family:var(--disp);font-weight:600;font-size:14.5px;color:var(--cream)}
+.ocard>summary::-webkit-details-marker{display:none}
+.ocard>summary::after{content:"＋";margin-left:auto;color:var(--cream-faint);
+  font-family:var(--num);font-size:13px;flex:0 0 auto}
+.ocard[open]>summary::after{content:"−"}
+.ocard[open]>summary{border-bottom:1.5px solid var(--rule)}
+.ocard .obody{padding:11px 13px 12px}
+.ocard .obody .olk{margin:0 0 10px}
+.ocard>summary{min-height:0}
+.ocard>summary .tag{flex:0 0 auto}
+.ocard .obody>p{margin:0 0 9px;font-size:13px;line-height:1.8}
+.ocard .obody>p:last-child{margin-bottom:0}
 .at{font-family:var(--num);font-size:12.5px;font-weight:500;font-variant-numeric:tabular-nums;
   color:var(--cream-faint);padding-top:16px;text-align:right}
 .rail{position:relative}
@@ -1569,7 +1586,18 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         </div>
       </details>
 
+
       <ul class="route">
+        <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
+          <p class="optlead">出門前，叫車 7 分鐘</p>
+          <details class="ocard"><summary>도모헌 道暮軒 · 喝咖啡</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：도모헌 부산 남천동">MAP</a><a href="https://map.naver.com/p/search/%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：도모헌 부산 남천동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：도모헌 부산 남천동">KAKAO</a></span></p>
+              <p><strong>水營區黃嶺山路7番吉 60，從住的地方叫車約 7 分鐘。免費，10:00–18:00（週六到 20:00）、週一公休。</strong>前釜山市長官邸改成的文化空間，庭園裡停著古董車，室內有媒體藝術，看得到市區全景。Google 4.7／77。</p>
+              <p><strong>裡面就是 MOMOS 咖啡 도모헌점</strong>（4.5／81）—— 這家<strong>不用機器、只做 batch brew</strong>，跟影島那間烘豆所同品牌但完全不同做法。<strong>這樣就不用為了 MOMOS 把 D4 的影島動線拆掉。</strong></p>
+              <p>它被列進釜山賞楓名所之一。<strong>釜山的楓紅期是 10 月底到 11 月中旬</strong>，你們卡在最前緣 —— 會看到開始轉色的，但不是最濃那幾天。在黃嶺山路上，但<strong>是叫車到門口，不是爬山</strong>。</p>
+            </div></details>
+        </div></li>
         <li class="stop eat"><div class="at">11:30</div><div class="rail"></div><div class="cell">
           <div class="nm2">玉伊家冷麵刀削麵 <span class="kr">옥이네밀면칼국수</span><span class="tag">確定</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：옥이네밀면칼국수 민락동">MAP</a><a href="https://map.naver.com/p/search/%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：옥이네밀면칼국수 민락동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：옥이네밀면칼국수 민락동">KAKAO</a></span></div>
           <p class="tip"><strong>民樂路 13 號，走路就到。11:00–21:00，不用訂位。</strong>Kakao <strong>4.5／274</strong>、Google <strong>4.4／261</strong> —— 兩邊幾乎一樣，是這份清單裡少數沒有「外國人灌分」問題的一家。₩1,000–10,000，也是最便宜的一餐。</p>
@@ -1591,6 +1619,15 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="tip"><strong>分頭走完全可行，而且比四個人一起更順。</strong>吃完冷麵在民樂站分開：想看展的搭三站到 동백역、走 12 分鐘進場；其他人搭一站到 Centum City 先開始逛。看完展從 동백역搭兩站就到 Centum City 會合 —— <strong>全程多花約 2.5 小時，但百貨五小時夠逛，不會有人在等</strong>。票 <strong>₩18,000 一個人</strong>，現場買，不用先訂。</p><p class="tip">最後入場 18:00，所以不用趕 13:00 這班 —— 百貨先逛一輪、15:00 再過去看，17:00 回來會合也成立。<strong>整天唯一的硬時間是 19:00 的晚餐</strong>，其他都可以滑。</p><p class="tip"><strong>展覽附近能逛的不多</strong>，那一帶是飯店和 Marine City 住宅區，不是商店街。想在附近多待的話只有 <strong>동백섬海岸步道</strong>（就在隔壁，平路一圈約 2 公里，有 APEC 누리마루，免費）—— 那是散步看海，不是逛街。真正的逛街主場是回程的新世界百貨。</p>
           <p class="warn"><strong>本來 10/25 就要結束 —— 剛好是你們落地前一天。</strong>官方售票頁已經把期間改成 2026.05.22–2027.01.03，所以你們進得去。頁面裡還留著舊的 10/25 公告沒清掉，出發前再確認一次比較保險。</p>
           <p class="warn"><strong>兩件先知道比較好的事：</strong>他的《Sail Away》系列在畫廊是以<strong>版數 69 的微噴輸出</strong>販售，不全是手繪原作 —— 首爾場是原作混印刷，原作靠厚塗的凸起認得出來，側看就知道。另外<strong>釜山場只有一層樓</strong>；首爾場在서촌有三層，含工作室復刻、紀錄片和兩個大型裝置，這裡很可能是精簡版，別照著首爾的心得期待。</p>
+        </div></li>
+        <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
+          <p class="optlead">就在新世界對面，過馬路就到</p>
+          <details class="ocard"><summary>APEC 나루공원 渡口公園</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：APEC나루공원 부산">MAP</a><a href="https://map.naver.com/p/search/APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：APEC나루공원 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：APEC나루공원 부산">KAKAO</a></span></p>
+              <p><strong>水營江邊大路 93，就在新世界 Centum City 和電影殿堂正對面。24 小時、免費</strong>，Google 4.5／1,160。沿水營江的長條狀公園，有跑道和自行車道，人不多。有評論直接寫「beautiful foliage in the autumn」。</p>
+              <p><strong>完全不用繞路</strong> —— 進百貨之前先走 20 分鐘，或逛累了出來透氣。<strong>10/28 日落 17:36</strong>，傍晚過去還有光，之後會點小燈。</p>
+            </div></details>
         </div></li>
         <li class="stop key"><div class="at">15:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">新世界百貨 Centum City<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：신세계백화점 센텀시티점">MAP</a><a href="https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：신세계백화점 센텀시티점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：신세계백화점 센텀시티점">KAKAO</a></span></div>
@@ -1640,31 +1677,39 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="warn">看天氣和海況營業，浪大就不開。出發前一兩天查一下，沒開就直接去白淺灘。<br><strong>不要點海膽。</strong>剛去過的旅客特別提了這一條 —— 貴又踩雷。想吃海鮮就點現撈的其他品項。</p>
           <button type="button" class="jump" data-sec="mt-food" data-tab="a6">影島有什麼<span class="ar">&rarr;</span></button>
         </div></li>
-        <li class="stop key"><div class="at">13:00</div><div class="rail"></div><div class="cell">
-          <div class="nm2">太宗台跨海滑索<span class="tag">新開</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Google Maps：태종대 오션플라잉 테마파크">MAP</a><a href="https://map.naver.com/p/search/%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Naver 地圖：태종대 오션플라잉 테마파크">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Kakao Map：태종대 오션플라잉 테마파크">KAKAO</a></span></div>
-          <p class="tip">태종대 오션플라잉 테마파크。<strong>從海女村只有 1.5 公里、叫車 5 分鐘</strong>，正好夾在海女村和白淺灘中間，不繞路。653 公尺跨海單程，滑到감지해변旁的下站，有接駁車載回出發點。<strong>₩20,000</strong>（10/6 重新開幕時從 ₩30,000 調降）。出發站在 4 樓，樓下是改名 Age 的海景咖啡廳，10:00–20:30 無休。</p>
-          <p class="warn">6 月因前業者欠繳使用費停業，影島區重新招標換人，<strong>10/6 才重開</strong> —— 你去的時候只營運三週，公告還在變：Threads 上寫滑索 09:15–17:15、午休 11:45–12:45，Google 標 10:30–19:00，兩邊對不起來。<strong>當天先打 051-404-0219 確認</strong>。<br><strong>風大會停開</strong>，最低體重 30 公斤（風強時門檻還會往上調）。10 月底釜山海風每小時 18 公里是常態，影島南端又是全市風最強的海岬之一 —— 撲空機率不低。沒開就直接往白淺灘，後面所有時間回到原本的 13:30／14:30／15:15／16:00。</p>
-        </div></li>
-        <li class="stop key"><div class="at">14:15</div><div class="rail"></div><div class="cell">
-          <div class="nm2">白淺灘文化村<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Google Maps：흰여울문화마을">MAP</a><a href="https://map.naver.com/p/search/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Naver 地圖：흰여울문화마을">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Kakao Map：흰여울문화마을">KAKAO</a></span></div>
-          <p class="tip">從太宗台叫車約 15 分鐘。懸崖邊的老聚落，幾乎每間房子都改成海景咖啡廳，比甘川洞人少很多、坡也緩。吃飽了進來喝一杯剛好。</p>
-          <p class="tip"><strong>這裡的足浴和按摩收現金比較便宜</strong>，有打算做的話身上多帶點韓元。</p>
-          <p class="warn">那間最有名、現在叫 <strong>age</strong> 的咖啡廳 —— 剛去過的人說東西難吃、低消是飲料也普通，純粹是拍照漂亮。要去就當成拍照點，別期待餐飲。（夏天被嫌沒冷氣，十月底不是問題。）</p>
-        </div></li>
-        <li class="stop key"><div class="at">15:15</div><div class="rail"></div><div class="cell">
-          <div class="nm2">松島海上纜車<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Google Maps：송도해상케이블카">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Naver 地圖：송도해상케이블카">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Kakao Map：송도해상케이블카">KAKAO</a></span></div>
-          <p class="tip">從白淺灘叫車約 20 分鐘。買來回票（原價約 ₩24,000），對岸是松島天空公園（9:00–20:00），有觀景台和小王子雕像。<br><strong>來回票不管從哪一端出發，都可以中途下車逛完再搭回去</strong>，不用急著在上面拍完就走。</p>
-        </div></li>
-        <li class="stop"><div class="at">16:00</div><div class="rail"></div><div class="cell">
-          <div class="nm2">松島龍宮雲橋<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Google Maps：송도용궁구름다리">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Naver 地圖：송도용궁구름다리">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Kakao Map：송도용궁구름다리">KAKAO</a></span></div>
-          <p class="tip">纜車對岸那站走過去，127 公尺長、離海面 25 公尺，從岩南公園接到東섬小島。門票 ₩1,000，下車跟著指標走會看到小售票亭。</p>
-          <p class="warn">9:00–17:30 關門，比纜車早很多。一趟纜車把公園和雲橋一起走完再下山。</p>
-        </div></li>
-        <li class="stop"><div class="at">16:45</div><div class="rail"></div><div class="cell">
-          <div class="nm2">北港親水公園・看鯊魚<span class="tag alt">還在才去</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Google Maps：부산항 북항 친수공원">MAP</a><a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Naver 地圖：부산항 북항 친수공원">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Kakao Map：부산항 북항 친수공원">KAKAO</a></span></div>
-          <p class="tip">鯊魚「부캉이」<span class="kr">부산＋북항</span>，9/18 出現在人工水道，推測是六鰓鯊、3–4 公尺。從南浦洞搭 1 號線到釜山站兩站，6 號出口上二樓走空中步道約 10–15 分鐘。</p>
-          <p class="tip">大約每 10–20 分鐘浮現一次。要站<strong>貼近水面的欄杆邊</strong>，別站高處 —— 反光加距離遠幾乎看不到。熱門點在電線標記「01E-수1~수3」附近，牠常在那迴轉。<strong>親水區晚上 6 點關閉 —— 加了滑索之後這站只剩 75 分鐘，看不到就別硬等，直接往南浦。</strong></p>
-          <p class="warn">出發前一兩天搜「부캉이」確認還在不在。官方 9/29 用船和水柱引導五小時沒成功，但牠隨時可能自己游走，單位也還在想辦法引牠出海 —— 到 10/29 很可能已經不在了。不在就跳過這站，行程照原本走。</p>
+        <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
+          <p class="optlead">中間這五站不排時間 —— 累了就砍，點開看細節</p>
+          <details class="ocard"><summary>太宗台跨海滑索<span class="tag">新開</span></summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Google Maps：태종대 오션플라잉 테마파크">MAP</a><a href="https://map.naver.com/p/search/%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Naver 地圖：태종대 오션플라잉 테마파크">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Kakao Map：태종대 오션플라잉 테마파크">KAKAO</a></span></p>
+            <p class="tip">태종대 오션플라잉 테마파크。<strong>從海女村只有 1.5 公里、叫車 5 分鐘</strong>，正好夾在海女村和白淺灘中間，不繞路。653 公尺跨海單程，滑到감지해변旁的下站，有接駁車載回出發點。<strong>₩20,000</strong>（10/6 重新開幕時從 ₩30,000 調降）。出發站在 4 樓，樓下是改名 Age 的海景咖啡廳，10:00–20:30 無休。</p>
+            <p class="warn">6 月因前業者欠繳使用費停業，影島區重新招標換人，<strong>10/6 才重開</strong> —— 你去的時候只營運三週，公告還在變：Threads 上寫滑索 09:15–17:15、午休 11:45–12:45，Google 標 10:30–19:00，兩邊對不起來。<strong>當天先打 051-404-0219 確認</strong>。<br><strong>風大會停開</strong>，最低體重 30 公斤（風強時門檻還會往上調）。10 月底釜山海風每小時 18 公里是常態，影島南端又是全市風最強的海岬之一 —— 撲空機率不低。沒開就直接往白淺灘，後面所有時間回到原本的 13:30／14:30／15:15／16:00。</p>
+            </div></details>
+          <details class="ocard"><summary>白淺灘文化村</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Google Maps：흰여울문화마을">MAP</a><a href="https://map.naver.com/p/search/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Naver 地圖：흰여울문화마을">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" target="_blank" rel="noopener" title="Kakao Map：흰여울문화마을">KAKAO</a></span></p>
+            <p class="tip">從太宗台叫車約 15 分鐘。懸崖邊的老聚落，幾乎每間房子都改成海景咖啡廳，比甘川洞人少很多、坡也緩。吃飽了進來喝一杯剛好。</p>
+            <p class="tip"><strong>這裡的足浴和按摩收現金比較便宜</strong>，有打算做的話身上多帶點韓元。</p>
+            <p class="warn">那間最有名、現在叫 <strong>age</strong> 的咖啡廳 —— 剛去過的人說東西難吃、低消是飲料也普通，純粹是拍照漂亮。要去就當成拍照點，別期待餐飲。（夏天被嫌沒冷氣，十月底不是問題。）</p>
+            </div></details>
+          <details class="ocard"><summary>松島海上纜車</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Google Maps：송도해상케이블카">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Naver 地圖：송도해상케이블카">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EB%8F%84%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener" title="Kakao Map：송도해상케이블카">KAKAO</a></span></p>
+            <p class="tip">從白淺灘叫車約 20 分鐘。買來回票（原價約 ₩24,000），對岸是松島天空公園（9:00–20:00），有觀景台和小王子雕像。<br><strong>來回票不管從哪一端出發，都可以中途下車逛完再搭回去</strong>，不用急著在上面拍完就走。</p>
+            </div></details>
+          <details class="ocard"><summary>松島龍宮雲橋</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Google Maps：송도용궁구름다리">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Naver 地圖：송도용궁구름다리">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EB%8F%84%EC%9A%A9%EA%B6%81%EA%B5%AC%EB%A6%84%EB%8B%A4%EB%A6%AC" target="_blank" rel="noopener" title="Kakao Map：송도용궁구름다리">KAKAO</a></span></p>
+            <p class="tip">纜車對岸那站走過去，127 公尺長、離海面 25 公尺，從岩南公園接到東섬小島。門票 ₩1,000，下車跟著指標走會看到小售票亭。</p>
+            <p class="warn">9:00–17:30 關門，比纜車早很多。一趟纜車把公園和雲橋一起走完再下山。</p>
+            </div></details>
+          <details class="ocard"><summary>北港親水公園・看鯊魚<span class="tag alt">應該沒有了</span></summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Google Maps：부산항 북항 친수공원">MAP</a><a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Naver 地圖：부산항 북항 친수공원">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Kakao Map：부산항 북항 친수공원">KAKAO</a></span></p>
+            <p class="tip">鯊魚「부캉이」<span class="kr">부산＋북항</span>，9/18 出現在人工水道，推測是六鰓鯊、3–4 公尺。從南浦洞搭 1 號線到釜山站兩站，6 號出口上二樓走空中步道約 10–15 分鐘。</p>
+            <p class="tip">大約每 10–20 分鐘浮現一次。要站<strong>貼近水面的欄杆邊</strong>，別站高處 —— 反光加距離遠幾乎看不到。熱門點在電線標記「01E-수1~수3」附近，牠常在那迴轉。<strong>親水區晚上 6 點關閉 —— 加了滑索之後這站只剩 75 分鐘，看不到就別硬等，直接往南浦。</strong></p>
+            <p class="warn">出發前一兩天搜「부캉이」確認還在不在。官方 9/29 用船和水柱引導五小時沒成功，但牠隨時可能自己游走，單位也還在想辦法引牠出海 —— 到 10/29 很可能已經不在了。不在就跳過這站，行程照原本走。</p>
+            </div></details>
         </div></li>
         <li class="stop eat"><div class="at">17:45</div><div class="rail"></div><div class="cell">
           <div class="nm2">南浦洞・國際市場・BIFF<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：국제시장 부산">MAP</a><a href="https://map.naver.com/p/search/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：국제시장 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：국제시장 부산">KAKAO</a></span></div>
@@ -1673,12 +1718,13 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="tip"><strong>ept 釜山光復店</strong>（광복로 57-1，一二樓，<strong>開到 22:30</strong>）—— 跟 D2 海雲台那家同品牌，光復路上，Olive Young 和樂天超市都在走路範圍內，哪天方便就哪天逛，不用兩家都跑。</p>
           <button type="button" class="jump" data-sec="mt-food" data-tab="a8">南浦洞有什麼<span class="ar">&rarr;</span></button>
         </div></li>
-        <li class="stop key"><div class="at">18:45</div><div class="rail"></div><div class="cell">
+        <li class="stop key"><div class="at free">順路</div><div class="rail"></div><div class="cell">
           <div class="nm2">Olive Young 南浦 Town 店<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%82%A8%ED%8F%AC%ED%83%80%EC%9A%B4%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：올리브영 남포타운점">MAP</a><a href="https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%82%A8%ED%8F%AC%ED%83%80%EC%9A%B4%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：올리브영 남포타운점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%82%A8%ED%8F%AC%ED%83%80%EC%9A%B4%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：올리브영 남포타운점">KAKAO</a></span></div>
           <p class="tip">中區<strong>비프광장로 40</strong>，就在 BIFF 廣場入口 —— 跟你們 17:45 那站是同一個地方，走出來就是。<strong>10:00–22:30</strong>。</p>
           <p class="tip"><strong>2026/8/28 開幕，約 900 坪、四層樓</strong>（≈ 2,975 平方公尺）。這是<strong>全韓國第二大的 Olive Young</strong>，僅次於明洞旗艦店，釜山最大。原本的光復 Town 店搬過來擴大改名的。開幕初期營業額有七成來自外國客，店員配英中日語，還有釜山第一台 AI 翻譯機。</p>
           <p class="tip"><strong>樓層怎麼逛：</strong><br><b>1F</b> 結帳（有自助）＋ K-Favorites 暢銷區 ＋ Olive Young Goods 伴手禮<br><b>2F</b> 彩妝、Luxe Edit 高端線、香水、美妝工具、Hapa Kristin 美瞳<br><b>3F</b> 髮品、身體、K 零食、保健食品、生活雜貨、男士；有大型零食飲料 lounge<br><b>4F</b> 保養、藥妝、<strong>面膜圖書館</strong>、Advanced Derma；Skin Scan 膚質檢測和個人色彩測量也在樓上</p>
-          <p class="warn"><strong>一小時絕對不夠。</strong>四層樓加上尖峰結帳要排約 30 分鐘 —— 盡量用自助結帳。好消息是這家開到 22:30、樂天超市開到 23:00，所以 19:45 那個時間不用死守，慢慢逛沒關係。<br>退稅帶護照，結帳時直接問即時退稅。</p>
+          <details class="whyd"><summary>其他人不用陪逛 · 四個走路 5–10 分鐘的去處</summary><div class="why"><p><br>・<strong>BIFF 씨앗호떡（種子糖餅）</strong> —— 就在門口，비프광장로 36。兩攤並排、紅招牌那攤自稱元祖，₩2,000–2,500，<strong>開到 22:00</strong>。外酥內 Q、內餡是壓碎的堅果和葵花籽，釜山限定。兩攤都買來比也行。<br>・<strong>樂天百貨光復店 頂樓花園＋展望台</strong> —— 中央大路 2，走路約 8 分鐘，<strong>免費、10:30–21:00</strong>，Google 4.7。看得到港口，<strong>每整點有音樂噴泉</strong>。<br>・<strong>龍頭山公園・釜山塔</strong> —— 從光復路搭電扶梯上去約 10 分鐘。公園免費；塔上展望台 <strong>10:00–22:00</strong>（要門票），360 度看港口和市區，夜景好。<br>・<strong>ept 釜山光復店</strong>（광복로 57-1）—— 球鞋選物，<strong>開到 22:30</strong>。<br><strong>約在 19:45 的瘋狂烤腸會合最簡單</strong>，那家在光復路 16-2，從哪一個點走回來都不遠。</p></div></details>
+                    <p class="warn"><strong>一小時絕對不夠。</strong>四層樓加上尖峰結帳要排約 30 分鐘 —— 盡量用自助結帳。好消息是這家開到 22:30、樂天超市開到 23:00，所以 19:45 那個時間不用死守，慢慢逛沒關係。<br>退稅帶護照，結帳時直接問即時退稅。</p>
         </div></li>
         <li class="stop eat"><div class="at">19:45</div><div class="rail"></div><div class="cell">
           <div class="nm2">瘋狂烤腸 <span class="kr">미친막창 본점</span><span class="tag">確定</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Google Maps：미친막창 본점 광복로">MAP</a><a href="https://map.naver.com/p/search/%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Naver 地圖：미친막창 본점 광복로">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Kakao Map：미친막창 본점 광복로">KAKAO</a></span></div>
@@ -1687,7 +1733,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="tip"><strong>Kakao 4.3／72、Google 4.7／184</strong> —— 兩邊都高，店員會英文。有旅客寫「這裡完全不觀光客，當地人都往這裡擠」。</p>
           <button type="button" class="jump" data-sec="mt-food" data-tab="a8">南浦洞有什麼<span class="ar">&rarr;</span></button>
         </div></li>
-        <li class="stop"><div class="at">21:00</div><div class="rail"></div><div class="cell">
+        <li class="stop"><div class="at free">最後</div><div class="rail"></div><div class="cell">
           <div class="nm2">樂天超市 光復店<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：롯데마트 광복점">MAP</a><a href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：롯데마트 광복점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：롯데마트 광복점">KAKAO</a></span></div>
           <p class="tip">營業到 23:00，2F 可退稅、記得帶護照。伴手禮一次掃完 —— 東西多就從門口叫車回民樂洞。</p>
         </div></li>
