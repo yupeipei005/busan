@@ -196,8 +196,11 @@ h1{
 .flmeta{font-size:12px;color:var(--cream-soft)}
 .fldate{margin-left:auto;font-family:var(--num);font-size:12px;font-weight:500;color:var(--cream-faint)}
 .flroute{display:grid;grid-template-columns:auto minmax(3.5rem,1fr) auto;
-  gap:0 14px;align-items:center;padding:18px 18px 15px}
-.ep{display:grid;gap:1px}
+  gap:0 14px;align-items:start;padding:18px 18px 15px}
+.ep{display:grid;gap:1px;align-content:start}
+.ep .lk{margin-top:6px}
+.ep.r .lk{justify-content:flex-end}
+.ep .tzchip{margin-top:6px;justify-self:end}
 .ep.r{text-align:right;justify-items:end}
 .ep .code{font-family:var(--disp);font-weight:700;font-size:1.6rem;line-height:1;color:var(--cream)}
 .ep .time{font-family:var(--num);font-size:16px;font-weight:600;
@@ -214,6 +217,13 @@ h1{
 .flnotes li::before{content:"";position:absolute;left:0;top:.68em;
   width:6px;height:6px;border-radius:50%;background:var(--peri)}
 .flnotes li strong{color:var(--cream);font-weight:700}
+.flnotes .tt{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;
+  margin:7px 0 3px;padding:9px 12px;background:var(--sunk);
+  border:1.5px solid var(--rule);border-radius:12px;align-items:baseline}
+.flnotes .tt b{font-family:var(--num);font-variant-numeric:tabular-nums;
+  font-size:13px;color:var(--cream);white-space:nowrap}
+.flnotes .tt i{font-style:normal;font-size:12px;color:var(--cream-faint)}
+.flnotes .tt .hi{color:var(--butter)}
 .flnotes li.w{color:var(--signal)}
 .flnotes li.w::before{background:var(--signal)}
 .flnotes li.w strong{color:var(--signal)}
@@ -264,10 +274,10 @@ h1{
 .todo .tl>label{display:block}
 .whyd{margin-top:6px}
 .whyd>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;
-  font-family:var(--sans);font-size:12.5px;font-weight:500;line-height:1.6;
-  color:var(--cream-faint);transition:color .18s}
+  font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.6;
+  color:var(--cream-soft);transition:color .18s}
 .whyd>summary::-webkit-details-marker{display:none}
-.whyd>summary::after{content:"＋";font-family:var(--num);font-size:13px;line-height:1}
+.whyd>summary::after{content:"＋";font-family:var(--num);font-size:14px;line-height:1}
 .whyd[open]>summary::after{content:"−"}
 .whyd>summary:hover{color:var(--cream)}
 .whyd>summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
@@ -952,7 +962,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <span class="ovn">1</span>
         <span class="ovt">
           <span class="ovd">10.26 MON</span>
-          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>抵達夜</span><span class="tmp">19–23°<i class="rn">雨</i></span>
+          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>抵達夜</span><span class="tmp">18–21°<i class="rn">晨雨</i></span>
           <span class="ovpath"><b>20:05 落地</b><i>&rsaquo;</i><b>包車直送民樂洞</b><i>&rsaquo;</i><b>水邊最好湯飯</b><i>&rsaquo;</i><b>水邊公園看橋</b></span>
         </span>
         <span class="ovgo">&rsaquo;</span>
@@ -961,8 +971,8 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <span class="ovn">2</span>
         <span class="ovt">
           <span class="ovd">10.27 TUE</span>
-          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg>海雲台海岸線</span><span class="tmp">16–21°</span>
-          <span class="ovpath"><b>Luge</b><i>&rsaquo;</i><b>龍宮寺（可選）</b><i>&rsaquo;</i><b>青沙浦午餐</b><i>&rsaquo;</i><b>海岸列車</b><i>&rsaquo;</i><b>天空膠囊</b><i>&rsaquo;</i><b>米飛兔</b><i>&rsaquo;</i><b>海雲台沙灘</b><i>&rsaquo;</i><b>The Bay 101</b></span>
+          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg>海雲台海岸線</span><span class="tmp">15–21°<i class="rn">晴</i></span>
+          <span class="ovpath"><b>Luge</b><i>&rsaquo;</i><b>龍宮寺（可選）</b><i>&rsaquo;</i><b>青沙浦烤貝午餐</b><i>&rsaquo;</i><b>天空膠囊</b><i>&rsaquo;</i><b>米飛兔</b><i>&rsaquo;</i><b>海雲台沙灘</b><i>&rsaquo;</i><b>The Bay 101</b></span>
         </span>
         <span class="ovgo">&rsaquo;</span>
       </button>
@@ -970,7 +980,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <span class="ovn">3</span>
         <span class="ovt">
           <span class="ovd">10.28 WED</span>
-          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>新世界</span><span class="tmp">10–17°</span>
+          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>新世界</span><span class="tmp">5–16°<i class="rn">驟冷</i></span>
           <span class="ovpath"><b>冷麵午餐</b><i>&rsaquo;</i><b>看展（可自己去）</b><i>&rsaquo;</i><b>新世界百貨</b><i>&rsaquo;</i><b>水邊晚餐</b></span>
         </span>
         <span class="ovgo">&rsaquo;</span>
@@ -979,7 +989,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <span class="ovn">4</span>
         <span class="ovt">
           <span class="ovd">10.29 THU</span>
-          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-cable"/></svg>影島・南浦</span><span class="tmp">8–18°</span>
+          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-cable"/></svg>影島・南浦</span><span class="tmp">6–17°</span>
           <span class="ovpath"><b>海女村</b><i>&rsaquo;</i><b>太宗台滑索</b><i>&rsaquo;</i><b>白淺灘</b><i>&rsaquo;</i><b>松島纜車（可砍）</b><i>&rsaquo;</i><b>南浦洞</b><i>&rsaquo;</i><b>Olive Young</b><i>&rsaquo;</i><b>瘋狂烤腸</b></span>
         </span>
         <span class="ovgo">&rsaquo;</span>
@@ -988,7 +998,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <span class="ovn">5</span>
         <span class="ovt">
           <span class="ovd">10.30 FRI</span>
-          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>西面・回程</span><span class="tmp">10–19°</span>
+          <span class="ovh"><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>西面・回程</span><span class="tmp">14–21°</span>
           <span class="ovpath"><b>退房寄行李</b><i>&rsaquo;</i><b>老宅邸</b><i>&rsaquo;</i><b>西面逛街</b><i>&rsaquo;</i><b>李在模披薩</b><i>&rsaquo;</i><b>20:50 起飛</b></span>
         </span>
         <span class="ovgo">&rsaquo;</span>
@@ -1013,8 +1023,8 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <li>
           <input type="checkbox" id="bk-esim">
           <div class="tl">
-            <label for="bk-esim">買網路 eSIM · <strong>4 人各一張，出發前裝好</strong>
-              <span class="why">Klook／KKday 搜「韓國 eSIM 5 天」，在台灣就裝好，落地開啟就通。</span>
+            <label for="bk-esim">買網路 eSIM · <strong>Klook 已買</strong><span class="tag">已完成</span>
+              <span class="why"><strong>剩下的只有「出發前把四張都裝好」</strong> —— 在台灣有 WiFi 的時候掃 QR 裝，別等到機場。裝好不代表啟用，多數 eSIM 是<strong>落地開啟後才開始算天數</strong>。</span>
             </label>
             <details class="whyd">
               <summary>為什麼不租 WiFi 機，還有一個雷</summary>
@@ -1022,6 +1032,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
                 <p>D1 要用 LINE 跟司機對暗號、要找 1 號門，落地那一刻就得有網路，別留到機場櫃檯排隊。</p>
                 <p>四人共用一台 WiFi 機雖然便宜，但會綁在一起 —— 有人想先回民樂洞、有人留在南浦洞就有人斷網。</p>
                 <p><strong>注意：韓國 eSIM 多半是純數據，收不到台灣簡訊驗證碼。</strong>台灣的 SIM 要保持開機，只關行動數據、留簡訊漫遊，老宅邸訂位或刷卡 OTP 才收得到。</p>
+                <p><strong>裝好之後檢查三件事：</strong>① 設定裡兩張卡都在（台灣卡＋韓國 eSIM）；② <strong>台灣卡的「行動數據」關掉、「簡訊漫遊」開著</strong>；③ 把韓國 eSIM 設成預設數據。落地前先把這三項設定好，下飛機只要開關一次飛航模式就通。</p>
               </div>
             </details>
           </div>
@@ -1094,7 +1105,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         </li>
         <li>
           <input type="checkbox" id="p-sim">
-          <label for="p-sim">eSIM 已安裝 · 台灣 SIM 留簡訊漫遊
+          <label for="p-sim">eSIM 已安裝（Klook 已買）· 台灣 SIM 留簡訊漫遊
             <span class="why">上機前確認四個人都裝好了，落地只要在設定裡把韓國那組打開。台灣號碼別關機，OTP 要用。</span>
           </label>
         </li>
@@ -1121,8 +1132,9 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
 
     <h2 class="shd subhd">雜項</h2>
     <div class="ngrid">
-      <div class="ni wx"><h4>天氣 · 中央氣象廳 10/21 預報</h4><p><b>10/26（一）19–23°C · 有雨</b>，上午降雨機率 60%、下午 40%。<br>10/27（二）16–21°C · 晴<br><b>10/28（三）10–17°C</b> —— 這天開始明顯轉冷<br><b>10/29（四）8–18°C</b> · 全程最冷的一早<br>10/30（五）10–19°C · 晴<br>後四天降雨機率都只有 10%。</p>
-        <p><strong>比原本預期冷。</strong>清晨最低到 8°C，不是 12°C —— D3 晚上在 The Bay 101 海邊等夜景、D4 影島海邊都會很有感。<strong>防風外套之外，再帶一件可以疊穿的薄毛衣或刷毛。</strong>出發前一天再查一次，中期預報還會變。</p></div>
+      <div class="ni wx"><h4>天氣 · 10/24 更新</h4><p><b>10/26（一）18–21°C</b> · 上午可能下雨<br><b>10/27（二）15–21°C</b> · 晴<br><b>10/28（三）5–16°C</b> —— <strong>驟降，全程最冷</strong><br><b>10/29（四）6–17°C</b> · 晴到多雲<br><b>10/30（五）14–21°C</b> · 多雲</p>
+        <p><strong>比 10/21 那版又改了，而且是往兩頭拉：</strong>D3 從 10–17 掉到 <strong>5–16</strong>、D4 從 8–18 掉到 6–17，但 <strong>D5 反而從 10–19 回升到 14–21</strong>。落地那天的雨也從「整天 60%」縮成「上午可能下雨」。</p>
+        <p class="warn"><strong>10/28 清晨只有 5°C。</strong>這不是「薄外套＋針織」撐得住的溫度，<strong>那兩天要帶厚一點的外套</strong>（羽絨背心或鋪棉都好），或至少確保能疊三層。D3 早上去道暮軒、D4 整天在影島海邊，都是風直接吹的地方。<br>D5 回暖到 14–21，反而不用穿太多 —— 那天行李都寄放了，別把厚外套鎖在櫃子裡。</p><p class="tip">出發前一天再查一次，中期預報還會變。</p></div>
       <div class="ni alert"><h4>⚠ 颱風參碧 · 影響落地日</h4><p><strong>第 30 號颱風「參碧」（Champi）目前是超強颱風</strong>（905 hPa、58 m/s），10/21 的預報把路徑往北調了。預測 <strong>10/26 凌晨 3 點位於濟州西歸浦南方約 320 公里</strong>，屆時減弱到約 72 km/h，暴風半徑仍有 280 公里，之後轉東北。</p>
         <p>氣象廳說<strong>不預期登陸濟州</strong>，但濟州和南部海上會有強風大浪，10/25 雨區擴散到慶南一帶 —— 這就是你們 10/26 降雨機率 60% 的來源。</p>
         <p class="warn"><strong>IT606 20:05 落地可能受影響。</strong>不確定性很高：10/26 位置的 70% 機率半徑有 440 公里，各國預報也還不一致，氣象廳說 10/22 前後才會明朗。<br><strong>10/23–10/24 一定要再查一次</strong>，並且在司機 10/25 聯絡時主動告知班機可能延誤 —— 包車的免費等候只有 120 分鐘。</p></div>
@@ -1167,8 +1179,12 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         </div>
         <ul class="flnotes">
           <li>虎航在<strong>第一航廈</strong>，櫃檯人潮多，提前 3 小時、<strong>13:50 前到</strong>。</li>
-          <li>搭<strong>機捷</strong>到第一航廈站（A12）。台北車站直達車約 35 分鐘、普通車約 50 分鐘 —— 抓普通車的話 <strong>12:50 前上車</strong>。</li>
-          <li>可網路預辦登機，但要上傳護照；嫌麻煩就現場排托運。</li>
+          <li><strong>機捷直達車 · 10/26 實際班表</strong>（台北車站 A1 → 第一航廈 A12，36 分鐘）
+            <div class="tt"><b class="hi">13:00 → 13:36</b><i>離起飛還有 3 小時 14 分 · <strong>建議這班</strong></i><b>13:15 → 13:51</b><i>離起飛 2 小時 59 分</i><b>13:30 → 14:06</b><i>只剩 2 小時 44 分，開始吃緊</i></div>
+            <strong>虎航櫃檯通常起飛前 3 小時開</strong>，13:36 到剛好在開櫃前後，不用在關櫃邊緣擠；13:15 那班一落地櫃檯才剛開，四個人託運會比較趕。普通車 48 分鐘，兩種都是每 15 分一班。</li>
+          <li><strong>颱風的變數在這裡：</strong>10/26 上午可能下雨，台北到車站那段先抓鬆一點。機捷本身不太受雨影響，但如果班機延誤或取消，<strong>當天早上先看虎航的航班動態再出門</strong>。</li>
+          <li><strong>從北門站過去：</strong>機捷 A1 台北車站的入口就在<strong>北門站旁邊</strong>，有地下連通道、走約 5 分鐘 —— 比從台北車站主站體穿過去近很多。要搭 13:00 那班的話，<strong>12:45 前到北門</strong>就很從容。</li>
+                    <li>也可以先網路報到（要上傳護照），到機場只排行李托運那條，會快一點。</li>
           <li>韓國比台灣<strong>快 1 小時</strong>，落地後手機會自動跳。</li>
           <li>出關約 21:00 → 輕軌轉地鐵到廣安約 60–70 分鐘，末班車趕得上。</li>
         </ul>
@@ -1202,6 +1218,10 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <li>退稅櫃檯在 B24 旁邊，金額不多但不無小補。</li>
           <li>從西面 17:30 出發，2 號線到沙上轉輕軌約 45 分鐘。</li>
           <li>回程在出發地平均會晚 20–40 分鐘，抵達桃園約晚 10–20 分鐘，屬正常範圍。</li>
+          <li><strong>接機已訂 · KKday</strong>　10/30 22:30 · TPE T1 · IT607
+            <div class="tt"><b class="hi">經濟型 7 人座</b><i>4 人 · 4 件行李</i><b>民生東路三段 88 巷 1 號</b><i>台北市中山區 10491</i></div>
+            司機會在 10/25 05:38 前確認。<strong>落地後先開機、看 KKday 訂單裡的司機聯絡方式</strong>，出關前先報平安。KKday 接送的好處就是<strong>班機延誤可免費等候</strong>，不用趕。</li>
+          <li><strong class="sc">所以機捷末班車不用管了 —— 本來也趕不上。</strong>留著備查：10/30 當天 A12 → A1 只剩 23:07、23:22、<strong>23:37（末班）</strong>三班，都是普通車、49 分鐘、NT$160。22:30 是輪子落地，<strong>四個人等託運行李通常要 20–30 分</strong>，順的話 23:20 出關、不順就 23:35，而且回程平均還會晚 10–20 分鐘到。</li>
         </ul>
       </article>
 
@@ -1324,7 +1344,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
                  min="0" step="1" placeholder="0" value="1699" aria-label="機場包車">
         </div>
         <div class="brow">
-          <span class="bname"><label for="f-sim">eSIM · 4 張</label><i>出發前買</i></span>
+          <span class="bname"><label for="f-sim">eSIM · 4 張</label><i>Klook 已買 · 填金額</i></span>
           <input class="num bi" id="f-sim" data-cur="twd" type="number" inputmode="numeric"
                  min="0" step="1" placeholder="0" value="" aria-label="eSIM · 4 張">
         </div>
@@ -1344,7 +1364,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
                  min="0" step="1" placeholder="0" value="" aria-label="Luge 斜坡滑車">
         </div>
         <div class="brow">
-          <span class="bname"><label for="k-sky">天空膠囊 · 海岸列車</label></span>
+          <span class="bname"><label for="k-sky">天空膠囊</label><i>4 人一車單程 ₩60,000 · 不買一日票</i></span>
           <input class="num bi" id="k-sky" data-cur="krw" type="number" inputmode="numeric"
                  min="0" step="1" placeholder="0" value="" aria-label="天空膠囊 · 海岸列車">
         </div>
@@ -1394,35 +1414,35 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     <p class="lede"><strong>10/26 落地那天有雨</strong>，而且颱風參碧的路徑還在變 —— 折傘或輕便雨衣放隨身包，外套選防水的那件。你怕腳濕，這天穿涼鞋正好。</p>
     <p class="lede">真正會冷的是<strong>傍晚過後，而且都在海邊</strong>。D3、D4、D5 都 11 點才出門，避開了清晨最低溫；只有 D2 是 9 點出門。</p>
       <div class="fit" data-l="1">
-        <p class="fh"><span class="fday">D1</span><span class="fl">抵達夜 · 雨</span><span class="fs">10.26 MON</span><span class="tmp">19–23°<i class="rn">雨</i></span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#F4EDE2"></span><span class="sw" style="--c1:#C8A678"></span><span class="sw" style="--c1:#1E2B4A"></span></span></p>
+        <p class="fh"><span class="fday">D1</span><span class="fl">抵達夜 · 雨</span><span class="fs">10.26 MON</span><span class="tmp">18–21°<i class="rn">晨雨</i></span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#F4EDE2"></span><span class="sw" style="--c1:#C8A678"></span><span class="sw" style="--c1:#1E2B4A"></span></span></p>
         <p class="fsc">深藍夜海 × 廣安大橋暖金燈</p>
         <p class="ft"><strong>上淺下深。</strong>夜拍穿全黑會整個糊進背景 —— 奶油白或米色上衣才吃得到橋打過來的燈光，下身深色收乾淨。</p>
         <p class="ft">想更有味道就換<strong>焦糖或酒紅</strong>，暖色對上冷色的海夜，比純白更有層次。</p>
         <span class="shoe"><b>鞋</b>涼鞋這天最對 —— 有雨，水邊公園那段地面會濕，而且不用走遠。</span>
       </div>
       <div class="fit" data-l="2">
-        <p class="fh"><span class="fday">D2</span><span class="fl">海岸線 · 晴</span><span class="fs">10.27 TUE</span><span class="tmp">16–21°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#FFFFFF"></span><span class="sw" style="--c1:#8FB3D9"></span><span class="sw" style="--c1:#D9C9A8"></span></span></p>
+        <p class="fh"><span class="fday">D2</span><span class="fl">海岸線 · 晴</span><span class="fs">10.27 TUE</span><span class="tmp">15–21°<i class="rn">晴</i></span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#FFFFFF"></span><span class="sw" style="--c1:#8FB3D9"></span><span class="sw" style="--c1:#D9C9A8"></span></span></p>
         <p class="fsc">天空膠囊糖果色 × 龍宮寺朱紅 × 沙灘日落</p>
         <p class="ft"><strong>穿素色，讓景去花。</strong>天空膠囊的車廂本身就是粉藍粉紅鵝黃，龍宮寺是朱紅配金 —— 身上再有大面積印花就打架了。白、淺牛仔藍、淺卡其最安全。</p>
         <p class="ft">17:37 沙灘日落那段，<strong>淺色會被染成金的</strong>，是這天最好拍的十分鐘。</p>
         <span class="shoe"><b>鞋</b><strong>一定要球鞋。</strong>Luge 官網建議包頭鞋，拖鞋涼鞋會被勸退；吊椅和滑道也不適合露趾。</span>
       </div>
       <div class="fit" data-l="3">
-        <p class="fh"><span class="fday">D3</span><span class="fl">展覽 · 轉冷</span><span class="fs">10.28 WED</span><span class="tmp">10–17°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#FFFFFF"></span><span class="sw" style="--c1:#D6D9E0"></span><span class="sw" style="--c1:#C8A678"></span></span></p>
+        <p class="fh"><span class="fday">D3</span><span class="fl">展覽 · 轉冷</span><span class="fs">10.28 WED</span><span class="tmp">5–16°<i class="rn">驟冷</i></span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#FFFFFF"></span><span class="sw" style="--c1:#D6D9E0"></span><span class="sw" style="--c1:#C8A678"></span></span></p>
         <p class="fsc">鈷藍厚塗畫作 × Marine City 冷藍夜景</p>
         <p class="ft"><strong>這天穿白的。</strong>展覽主調是厚塗的鈷藍和裂紋白，站在那幅藍前面，全白或淺灰的對比最強。</p>
         <p class="ft">The Bay 101 的夜景是冷藍底加 Marine City 的暖黃窗光，<strong>米白、駝色在那個色溫裡最跳</strong>，深色會沉下去。</p>
         <span class="shoe"><b>加件</b>圍巾這天帶出門。18:00 後海邊掉到 12–13°C，而且是站著不動等燈亮，跟走路完全兩回事。</span>
       </div>
       <div class="fit" data-l="4">
-        <p class="fh"><span class="fday">D4</span><span class="fl">影島 · 最上相</span><span class="fs">10.29 THU</span><span class="tmp">8–18°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#E04B3A"></span><span class="sw" style="--c1:#F2C14E"></span><span class="sw" style="--c1:#FFFFFF"></span></span></p>
+        <p class="fh"><span class="fday">D4</span><span class="fl">影島 · 最上相</span><span class="fs">10.29 THU</span><span class="tmp">6–17°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#E04B3A"></span><span class="sw" style="--c1:#F2C14E"></span><span class="sw" style="--c1:#FFFFFF"></span></span></p>
         <p class="fsc">白淺灘白牆 × 彩色小屋 × 懸崖藍海</p>
         <p class="ft"><strong>一個飽和亮色當主角，其餘素色。</strong>白淺灘是白牆、藍海、彩色小屋，背景已經夠乾淨，正紅／鮮黃／橘／草綠站上去最跳。</p>
         <p class="ft">想走反方向就<strong>全白</strong>，整個人融進白牆裡，也是一種拍法。</p>
         <span class="shoe"><b>鞋</b>球鞋。滑索要穿安全吊帶，白淺灘是懸崖階梯，南浦洞還要逛到 19:45 —— 這天走最多。<br><b>注意</b>滑索<strong>別戴長圍巾、別穿太蓬的外套</strong>，會卡吊帶 —— 跟 D3 的圍巾要錯開。</span>
       </div>
       <div class="fit" data-l="5">
-        <p class="fh"><span class="fday">D5</span><span class="fl">西面 · 回程</span><span class="fs">10.30 FRI</span><span class="tmp">10–19°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#B08968"></span><span class="sw" style="--c1:#8C7A6B"></span><span class="sw" style="--c1:#2B2B2B"></span></span></p>
+        <p class="fh"><span class="fday">D5</span><span class="fl">西面 · 回程</span><span class="fs">10.30 FRI</span><span class="tmp">14–21°</span><span class="sws" aria-hidden="true"><span class="sw" style="--c1:#B08968"></span><span class="sw" style="--c1:#8C7A6B"></span><span class="sw" style="--c1:#2B2B2B"></span></span></p>
         <p class="fsc">田浦紅磚 × 水泥 × 霓虹</p>
         <p class="ft"><strong>大地色系。</strong>田浦咖啡街是紅磚、水泥、鐵件那種工業文青調，卡其、焦糖、棕、奶茶色站進去最融。</p>
         <p class="ft">想對比就<strong>黑白極簡</strong>，在紅磚前面也很利落。</p>
@@ -1454,7 +1474,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     <div class="day" data-l="1" id="d1" role="tabpanel" aria-labelledby="t1">
       <div class="dayhead">
         <span class="badge">1</span>
-        <div><span class="stamp">10.26 MON</span><h3><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>抵達夜<span class="tmp">19–23°<i class="rn">雨</i></span></h3></div>
+        <div><span class="stamp">10.26 MON</span><h3><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>抵達夜<span class="tmp">18–21°<i class="rn">晨雨</i></span></h3></div>
         <p class="gist">今晚不安排任何事。放下行李，去海邊坐著。</p>
       </div>
       <ul class="route">
@@ -1492,9 +1512,16 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     <div class="day" data-l="2" id="d2" role="tabpanel" aria-labelledby="t2" hidden>
       <div class="dayhead">
         <span class="badge">2</span>
-        <div><span class="stamp">10.27 TUE · 9:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg>海雲台海岸線<span class="tmp">16–21°</span></h3></div>
+        <div><span class="stamp">10.27 TUE · 9:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-train"/></svg>海雲台海岸線<span class="tmp">15–21°<i class="rn">晴</i></span></h3></div>
         <p class="gist">五天裡最滿的一天。從機張一路搭到海雲台，全程沿海，不回頭。9:30 到 Luge 是為了排一開門的第一批。</p>
       </div>
+      <details class="sidenote top"><summary><h4><svg class="ic" aria-hidden="true"><use href="#i-noodle"/></svg>想吃 31cm 刀削麵？D2 和 D3 整天對調<span class="tag alt">要換就整天換</span></h4></summary><div class="sbody">
+      <p><strong>松亭 31cm 本店週二公休，所以 10/27 這天吃不到。</strong>真的想吃，就把 <strong>D2（海雲台海岸線）和 D3（新世界）整天對調</strong>：海岸線改成 10/28 週三，那天 31cm 有開。</p>
+      <p><strong>對調後可以照原本排：</strong>Luge 天天 10:00–18:00、展覽天天 10:00–19:00、玉伊家只週日休、道暮軒只週一休、新世界天天開 —— <strong>這幾個都不卡。</strong></p>
+      <p class="warn"><strong>但代價有兩個，而且都不小：</strong><br><strong>① 10/28 是 5–16°C，全程最冷的一天。</strong>10/27 是 15–21°C。把 Luge、海岸、天空膠囊、沙灘散步到 The Bay 101 等日落這一整天的戶外行程，搬到清晨只有 5 度的那天 —— 百貨日反而擺在暖的那天，完全反過來。<br><strong>② HAEMAKKI 醬油蟹週三公休。</strong>它是 D2 晚餐的第二順位（Naver 4.63／1,852、블루리본認證），對調後就吃不到了。其他候選不受影響。</p>
+      <p><strong>我的看法：不值得。</strong>為了一碗刀削麵，把最冷的一天換成全戶外，而且青沙浦烤貝（동백하우스 Kakao 4.6／90）本來就在同一條路線上、分數還更高。<strong>真的很想吃 31cm 的話，海雲台구남로41번길 46 有分店</strong>（週一休，所以週二有開，Google 4.4／514，10:50–14:50／16:00–20:50）—— 那天傍晚你們本來就在海雲台。</p>
+      </div></details>
+
       <ul class="route">
         <li class="stop eat"><div class="at">8:40</div><div class="rail"></div><div class="cell">
           <div class="nm2">All Sunday 貝果 · 外帶<span class="tag">已定</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Google Maps：올선데이 광안">MAP</a><a href="https://map.naver.com/p/search/%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Naver 地圖：올선데이 광안">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%AC%EC%84%A0%EB%8D%B0%EC%9D%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Kakao Map：올선데이 광안">KAKAO</a></span></div>
@@ -1516,25 +1543,27 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="tip">從停車場要走一段下坡階梯才到主殿，回程是上坡。<strong>不想走就跳過</strong>，直接往松亭吃午餐，整個上午會鬆很多。</p>
         </div></li>
         <li class="stop eat"><div class="at">13:00</div><div class="rail"></div><div class="cell">
-          <div class="nm2">午餐<span class="tag">松亭刀削麵優先</span></div>
-          <p class="tip">松亭站就是海岸列車的起點，從龍宮寺過來剛好接上。</p>
+          <div class="nm2">午餐<span class="tag">青沙浦烤貝優先</span></div>
+          <p class="warn"><strong>原本排第一的松亭 31cm 海鮮刀削麵，10/27 是週二 —— 那家週二公休。</strong></p>
+          <p class="tip"><strong>所以改成：從龍宮寺直接叫車到青沙浦吃。</strong>約 15 公里、20–25 分鐘，跟「先到松亭上車、再搭列車過來」差不多時間，但<strong>省掉等車和松亭那一段的車票</strong>。</p>
+          <p class="tip"><strong>這樣做的連帶好處：海岸列車那段就不用買一日票了。</strong>你們實際只需要<strong>青沙浦 → 尾浦的天空膠囊單程</strong>，吃完走到青沙浦站上車就好。原本的一日票 ₩16,000／人是為了「松亭上車、沿路跳站」才划算，現在用不到。</p>
           <div class="picks"><span class="ph">三選一 · 依序</span><ol>
-            <li><b>松亭 31cm 海鮮刀削麵<i class="k">송정 31cm 해물칼국수</i></b> —— 吃完直接上車，零繞路，價格最輕</li>
+            <li><b>青沙浦烤貝 · 兩家二選一</b> —— 從龍宮寺直接叫車 20–25 分鐘，吃完走到青沙浦站搭天空膠囊。<br><b>JJ 扇貝<i class="k">제이제이가리비</i></b> <span class="sc">Naver 4.46／1,943</span>　<span class="sc">Kakao 3.4／29</span> —— 可 Naver 訂位＋送兩顆鮑魚，開到 24:00。<b>但兩個平台落差很大</b><br><b>冬柏之家<i class="k">청사포 동백하우스</i></b> <span class="sc">Kakao 4.6／90</span> —— <b>就在藍線公園青沙浦站旁，下車不用走</b>，Kakao 這條街最高。22:00 關、沒查到能否訂位</li>
+            <li><b>松亭 31cm 海鮮刀削麵<i class="k">송정 31cm 해물칼국수</i></b> —— <b class="sc">10/27 週二公休，這天吃不到</b>。它 11:00–21:00、週二休。真的想吃刀削麵的話，海雲台구남로41번길 46 有分店（<b>週一休</b>，10:50–14:50／16:00–20:50，Google 4.4／514），但那在海雲台不在松亭</li>
             <li><b>機張市場吃螃蟹</b> —— 龍宮寺後往北 15 分鐘。대게／킹크랩，四人抓 <span class="sc">₩150,000–300,000</span>，另收桌布費 ₩6,000／人。來回多 30 分鐘，<b>這樣晚上的烤肉要取消</b></li>
-            <li><b>延到青沙浦吃烤貝</b> —— 先搭 14:00 列車再吃。모둠조개구이 ₩40,000、장어구이 ₩45,000。但天空膠囊要往後挪。<b>別挑 도희네</b>（다이닝코드 3.7／12），同一條街的 <b>동백하우스 <span class="sc">Kakao 4.6／90</span></b> 和 청미가 <span class="sc">4.5／129</span> 都高一截</li>
           </ol></div>
           <button type="button" class="jump" data-sec="mt-food" data-tab="a3">松亭有什麼<span class="ar">&rarr;</span></button>
         </div></li>
         <li class="stop"><div class="at">14:00</div><div class="rail"></div><div class="cell">
-          <div class="nm2">海岸列車 → 青沙浦<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Google Maps：해운대블루라인파크 청사포정거장">MAP</a><a href="https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Naver 地圖：해운대블루라인파크 청사포정거장">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Kakao Map：해운대블루라인파크 청사포정거장">KAKAO</a></span></div>
-          <p class="tip"><strong>買一日票（約 ₩16,000），每一站都可以下車一次</strong> —— 尾浦、青沙浦、松亭之間想跳著玩都行，不用一趟坐到底。</p>
-          <p class="tip">沿海慢行，中途可下車。青沙浦有雙子燈塔和天空步道 —— 懸空玻璃地板，走一小段就好。Diart 的本店也在這裡。</p>
+          <div class="nm2">青沙浦站 → 搭天空膠囊<span class="tag alt">不用買一日票</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Google Maps：해운대블루라인파크 청사포정거장">MAP</a><a href="https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Naver 地圖：해운대블루라인파크 청사포정거장">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Kakao Map：해운대블루라인파크 청사포정거장">KAKAO</a></span></div>
+          <p class="tip"><strong>直接叫車到青沙浦，所以海岸列車的一日票（₩16,000／人）省下來了</strong> —— 那張票是為了「松亭上車、沿路跳站」才划算。你們只需要下一站的<strong>天空膠囊單程</strong>。<strong>四個人省約 ₩64,000（約台幣 1,540）。</strong></p>
+          <p class="tip"><strong>吃完先在青沙浦走一走</strong>：雙子燈塔和天空步道就在旁邊 —— 懸空玻璃地板，走一小段就好。Diart 咖啡的本店也在這裡。</p>
         </div></li>
         <li class="stop key"><div class="at">15:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">天空膠囊 → 尾浦<span class="tag alt">現場買</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Google Maps：해운대블루라인파크 미포정거장">MAP</a><a href="https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Naver 地圖：해운대블루라인파크 미포정거장">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5" target="_blank" rel="noopener" title="Kakao Map：해운대블루라인파크 미포정거장">KAKAO</a></span></div>
           <p class="tip">從青沙浦往尾浦搭，別搭反方向 —— 這段的海景最好。四人一車不併團，約 30 分鐘。</p>
           <p class="tip"><strong>到現場再看。</strong>4 人一車單程 <strong>₩60,000</strong>（一人 ₩15,000）。<strong>窗口記得問「天空膠囊單程＋海岸列車全站」套票</strong> —— 4 人 ₩111,000，比分開買的 ₩124,000 省 ₩13,000，你們本來兩個都要搭。</p>
-          <p class="warn">平日也常售完。<strong>備案想好再去</strong>：沒票就只搭海岸列車（全站票一人 ₩16,000，每站可下車一次），路線和海景幾乎一樣，只差沒有玻璃車廂和高度。這樣後面的米飛兔和沙灘時間完全不受影響。</p>
+          <p class="warn">平日也常售完。<strong>備案想好再去</strong>：沒票就改搭海岸列車這一段（青沙浦→尾浦單程票，比全站一日票便宜），路線和海景幾乎一樣，只差沒有玻璃車廂和高度。這樣後面的米飛兔和沙灘時間完全不受影響。</p>
         </div></li>
         <li class="stop key"><div class="at">15:40</div><div class="rail"></div><div class="cell">
           <div class="nm2">米飛兔 Miffy Store<span class="kr">미피 스토어 부산</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%AF%B8%ED%94%BC%20%EC%8A%A4%ED%86%A0%EC%96%B4%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80" target="_blank" rel="noopener" title="Google Maps：미피 스토어 부산">MAP</a><a href="https://map.naver.com/p/search/%EB%AF%B8%ED%94%BC%20%EC%8A%A4%ED%86%A0%EC%96%B4%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80" target="_blank" rel="noopener" title="Naver 地圖：미피 스토어 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%AF%B8%ED%94%BC%20%EC%8A%A4%ED%86%A0%EC%96%B4%20%EB%B6%80%EC%82%B0%20%ED%95%B4%EC%9A%B4%EB%8C%80" target="_blank" rel="noopener" title="Kakao Map：미피 스토어 부산">KAKAO</a></span></div>
@@ -1545,6 +1574,13 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <li class="stop"><div class="at">16:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">海雲台沙灘・逛街<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" title="Google Maps：해운대해수욕장">MAP</a><a href="https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" title="Naver 地圖：해운대해수욕장">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" title="Kakao Map：해운대해수욕장">KAKAO</a></span></div>
           <p class="tip">尾浦就是沙灘東端，<strong>沿著海邊一路往西走，終點就是 The Bay 101</strong> —— 約 2 公里、慢慢走 40 分鐘。10 月底<strong>日落 17:37</strong>，走到底剛好趕上。走累了隨時可以切進海雲台市場那一帶逛街，再繞回海邊。</p>
+          <details class="ocard"><summary>找原價戰鬥陀螺</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：이마트 해운대점">MAP</a><a href="https://map.naver.com/p/search/%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：이마트 해운대점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：이마트 해운대점">KAKAO</a></span></p>
+              <p><strong>有旅客（10/17）回報：海雲台傳統市場的戰鬥陀螺<u>溢價一倍以上</u>，要買就去 emart 海雲台店裡面的玩具反斗城。</strong>BEYBLADE X BX-23 在那裡標 <strong>₩19,900</strong>。</p>
+              <p><strong>emart 海雲台店</strong>（좌동순환로 511，10:00–23:00 天天開，Google 4.2／3,610）。<strong>但它在左洞，不在구남로</strong> —— 從海雲台站搭 2 號線往東兩站到萇山站，或從沙灘叫車約 10 分鐘。B1 是超市、樓上有玩具反斗城。<strong>滿 ₩30,000 可退稅，記得帶護照。</strong></p>
+              <p><strong>順路的那家：안녕,마트（Hello Mart）</strong><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%95%88%EB%85%95%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%20%EA%B5%AC%EB%82%A8%EB%A1%9C41%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Google Maps：안녕마트 해운대 구남로41번길">MAP</a><a href="https://map.naver.com/p/search/%EC%95%88%EB%85%95%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%20%EA%B5%AC%EB%82%A8%EB%A1%9C41%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Naver 地圖：안녕마트 해운대 구남로41번길">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%95%88%EB%85%95%EB%A7%88%ED%8A%B8%20%ED%95%B4%EC%9A%B4%EB%8C%80%20%EA%B5%AC%EB%82%A8%EB%A1%9C41%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Kakao Map：안녕마트 해운대 구남로41번길">KAKAO</a></span><br>구남로41번길 19-1 一樓，<strong>海雲台站 3 號出口走 420 公尺</strong>，就在你們晚餐那條街上。<strong>10:00 開</strong>，Naver 78 則評論，0507-1438-0143。店面不大但零食泡麵塞得滿滿的 —— <strong>有沒有陀螺不確定，但它就在動線上，走過去看一眼不花時間。</strong>真要買得到原價的，還是 emart 那家穩。</p>
+            </div></details>
           <p class="tip"><strong>ept 海雲台店</strong>（구남로21번길 4，一二樓）—— 韓國的球鞋／生活風格品牌，2026/10/3 才開幕，這家是「YACHT CLUB LOCKER ROOM」主題。就在구남로上，跟晚餐同一條街。<strong>開到 23:00</strong>，吃完再逛也來得及。賣鞋、服飾、配件和聯名款。</p>
         </div></li>
 <li class="stop key"><div class="at">17:15</div><div class="rail"></div><div class="cell">
@@ -1572,7 +1608,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     <div class="day" data-l="3" id="d3" role="tabpanel" aria-labelledby="t3" hidden>
       <div class="dayhead">
         <span class="badge">3</span>
-        <div><span class="stamp">10.28 WED · 11:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>新世界<span class="tmp">10–17°</span></h3></div>
+        <div><span class="stamp">10.28 WED · 11:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>新世界<span class="tmp">5–16°<i class="rn">驟冷</i></span></h3></div>
         <p class="gist">昨天走滿了，今天只有兩站：中午看展，下午整個給百貨。晚餐走路八分鐘就到，下雨也不受影響。</p>
       </div>
 
@@ -1588,8 +1624,21 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
 
 
       <ul class="route">
+        <li class="stop eat"><div class="at">11:30</div><div class="rail"></div><div class="cell">
+          <div class="nm2">玉伊家冷麵刀削麵 <span class="kr">옥이네밀면칼국수</span><span class="tag">確定</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：옥이네밀면칼국수 민락동">MAP</a><a href="https://map.naver.com/p/search/%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：옥이네밀면칼국수 민락동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：옥이네밀면칼국수 민락동">KAKAO</a></span></div>
+          <p class="tip"><strong>民樂路 13 號，走路就到。11:00–14:50 ／ 16:00–21:00，<u>中間休息、週日公休</u>，不用訂位。</strong>Kakao <strong>4.5／274</strong>、Google <strong>4.4／261</strong> —— 兩邊幾乎一樣，是這份清單裡少數沒有「外國人灌分」問題的一家。₩1,000–10,000，也是最便宜的一餐。</p>
+          <p class="tip"><strong>點法：</strong>只有 밀면 和 칼국수 兩種（門口招牌就寫這兩個字，<strong>沒有蒸餃</strong>）。밀면 有<strong>물（清湯）</strong>和<strong>비빔（紅醬拌）</strong>兩款 —— 비빔那碗是豬肉片、小黃瓜、滷蛋，撒一層黃豆粉。칼국수是熱的。訪客重點：份量十足、價格實惠、老闆很親切。</p>
+          <p class="warn"><strong>午餐時段要排隊</strong>，11:30 剛好是尖峰起點 —— 想避開就 11:00 開門進去。<br><strong>那天 5–16°C，是五天裡最冷的一天</strong>（10/24 預報又往下修），中午大概 14–15 度。冰湯밀면會有點抖 —— 怕冷的人點 <strong>비빔밀면</strong>（沒湯）或 <strong>칼국수</strong>（熱湯麵），同一家都有。</p>
+          <details class="whyd"><summary>想吃蒸餃配海景的話，隔壁還有一家</summary><div class="why">
+          <p><strong>東面式冷麵 동면식밀면</strong> —— 民樂洞 178-5（廣安海邊路 251），Starbucks 隔壁、<strong>入口在巷子裡</strong>，別在海邊大馬路上找。11:00–20:30。</p>
+          <p>它的賣點是<strong>一大籠手工豬肉蒸餃</strong>（八到十顆，四個人兩碗麵兩籠餃就夠；有人說<strong>牛肉也好吃</strong>）和<strong>海景第一排</strong> —— 窗邊座位正對廣安大橋。菜單上還有豬肉수육。</p>
+          <p><strong>但麵本身韓國人只給 Kakao 3.6／133</strong>（Google 4.8／907，落差很大）。兩家走路都幾分鐘，哪天想吃餃子或想看橋，隨時可以換過去 —— 美食頁兩家都留著。</p>
+          </div></details>
+          <p class="tip"><strong>今天先吃麵，剩下的都看心情。</strong>硬時間只有兩個：<strong>玉伊家 14:50 休息</strong>、<strong>新世界 20:00 關</strong>。中間那四站（道暮軒、展覽、APEC、香水工房）想去幾個就去幾個，全跳過也成立 —— 直接去百貨逛到晚餐。</p>
+          <button type="button" class="jump" data-sec="mt-food" data-tab="a1">海雲台有什麼<span class="ar">&rarr;</span></button>
+        </div></li>
         <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
-          <p class="optlead">出門前，叫車 7 分鐘</p>
+          <p class="optlead">吃完麵之後 · 不排時間，想去再去</p>
           <details class="ocard"><summary>도모헌 道暮軒 · 喝咖啡</summary>
             <div class="obody">
               <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：도모헌 부산 남천동">MAP</a><a href="https://map.naver.com/p/search/%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：도모헌 부산 남천동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%8F%84%EB%AA%A8%ED%97%8C%20%EB%B6%80%EC%82%B0%20%EB%82%A8%EC%B2%9C%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：도모헌 부산 남천동">KAKAO</a></span></p>
@@ -1597,47 +1646,39 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
               <p><strong>裡面就是 MOMOS 咖啡 도모헌점</strong>（4.5／81）—— 這家<strong>不用機器、只做 batch brew</strong>，跟影島那間烘豆所同品牌但完全不同做法。<strong>這樣就不用為了 MOMOS 把 D4 的影島動線拆掉。</strong></p>
               <p>它被列進釜山賞楓名所之一。<strong>釜山的楓紅期是 10 月底到 11 月中旬</strong>，你們卡在最前緣 —— 會看到開始轉色的，但不是最濃那幾天。在黃嶺山路上，但<strong>是叫車到門口，不是爬山</strong>。</p>
             </div></details>
-        </div></li>
-        <li class="stop eat"><div class="at">11:30</div><div class="rail"></div><div class="cell">
-          <div class="nm2">玉伊家冷麵刀削麵 <span class="kr">옥이네밀면칼국수</span><span class="tag">確定</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：옥이네밀면칼국수 민락동">MAP</a><a href="https://map.naver.com/p/search/%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：옥이네밀면칼국수 민락동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%A5%EC%9D%B4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：옥이네밀면칼국수 민락동">KAKAO</a></span></div>
-          <p class="tip"><strong>民樂路 13 號，走路就到。11:00–21:00，不用訂位。</strong>Kakao <strong>4.5／274</strong>、Google <strong>4.4／261</strong> —— 兩邊幾乎一樣，是這份清單裡少數沒有「外國人灌分」問題的一家。₩1,000–10,000，也是最便宜的一餐。</p>
-          <p class="tip"><strong>點法：</strong>只有 밀면 和 칼국수 兩種（門口招牌就寫這兩個字，<strong>沒有蒸餃</strong>）。밀면 有<strong>물（清湯）</strong>和<strong>비빔（紅醬拌）</strong>兩款 —— 비빔那碗是豬肉片、小黃瓜、滷蛋，撒一層黃豆粉。칼국수是熱的。訪客重點：份量十足、價格實惠、老闆很親切。</p>
-          <p class="warn"><strong>午餐時段要排隊</strong>，11:30 剛好是尖峰起點 —— 想避開就 11:00 開門進去。<br><strong>那天 10–17°C，是五天裡最冷的一天</strong>，中午大概 15 度。冰湯밀면會有點抖 —— 怕冷的人點 <strong>비빔밀면</strong>（沒湯）或 <strong>칼국수</strong>（熱湯麵），同一家都有。</p>
-          <details class="whyd"><summary>想吃蒸餃配海景的話，隔壁還有一家</summary><div class="why">
-          <p><strong>東面式冷麵 동면식밀면</strong> —— 民樂洞 178-5（廣安海邊路 251），Starbucks 隔壁、<strong>入口在巷子裡</strong>，別在海邊大馬路上找。11:00–20:30。</p>
-          <p>它的賣點是<strong>一大籠手工豬肉蒸餃</strong>（八到十顆，四個人兩碗麵兩籠餃就夠；有人說<strong>牛肉也好吃</strong>）和<strong>海景第一排</strong> —— 窗邊座位正對廣安大橋。菜單上還有豬肉수육。</p>
-          <p><strong>但麵本身韓國人只給 Kakao 3.6／133</strong>（Google 4.8／907，落差很大）。兩家走路都幾分鐘，哪天想吃餃子或想看橋，隨時可以換過去 —— 美食頁兩家都留著。</p>
-          </div></details>
-          <p class="tip"><strong>今天的動線是一路往東再折回來：</strong>民樂（吃麵）→ 동백（看展）→ Centum City（逛街）→ 民樂（晚餐）。Centum City 剛好在回程路上，不用為了逛街多跑一趟。</p>
-          <button type="button" class="jump" data-sec="mt-food" data-tab="a1">海雲台有什麼<span class="ar">&rarr;</span></button>
-        </div></li>
-        <li class="stop"><div class="at">13:00</div><div class="rail"></div><div class="cell">
-          <div class="nm2">워너 브롱크호스트 展<span class="tag alt">想去的人自己去</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：그랜드조선 부산">MAP</a><a href="https://map.naver.com/p/search/%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：그랜드조선 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：그랜드조선 부산">KAKAO</a></span></div>
-          <p class="tip"><strong>《온 세상이 캔버스 / The Whole World's a Canvas》</strong> —— 南非裔、現居澳洲的 Werner Bronkhorst 亞洲首次個展，畫面裡總有小小的人在替風景上漆。藍色裂紋那件叫《CRACK》。</p>
-          <p class="tip">地點是 <strong>Grand Josun Busan 4 樓的 GROUNDSEESAW 釜山</strong>（해운대해변로 292），在海雲台沙灘<strong>西</strong>端、동백섬旁邊。<strong>吃完冷麵從民樂站搭 2 號線三站到동백역，再走 12 分鐘</strong>（門口到門口約 30 分鐘）；懶得走就叫車，從民樂洞直接過去約 15 分鐘。</p>
-          <p class="tip"><strong>10:00–19:00、18:00 最後入場</strong>，看完約 60 分鐘。<strong>₩18,000／人</strong>，四個人 ₩72,000。飯店不提供停車。</p>
-          <p class="tip"><strong>分頭走完全可行，而且比四個人一起更順。</strong>吃完冷麵在民樂站分開：想看展的搭三站到 동백역、走 12 分鐘進場；其他人搭一站到 Centum City 先開始逛。看完展從 동백역搭兩站就到 Centum City 會合 —— <strong>全程多花約 2.5 小時，但百貨五小時夠逛，不會有人在等</strong>。票 <strong>₩18,000 一個人</strong>，現場買，不用先訂。</p><p class="tip">最後入場 18:00，所以不用趕 13:00 這班 —— 百貨先逛一輪、15:00 再過去看，17:00 回來會合也成立。<strong>整天唯一的硬時間是 19:00 的晚餐</strong>，其他都可以滑。</p><p class="tip"><strong>展覽附近能逛的不多</strong>，那一帶是飯店和 Marine City 住宅區，不是商店街。想在附近多待的話只有 <strong>동백섬海岸步道</strong>（就在隔壁，平路一圈約 2 公里，有 APEC 누리마루，免費）—— 那是散步看海，不是逛街。真正的逛街主場是回程的新世界百貨。</p>
-          <p class="warn"><strong>本來 10/25 就要結束 —— 剛好是你們落地前一天。</strong>官方售票頁已經把期間改成 2026.05.22–2027.01.03，所以你們進得去。頁面裡還留著舊的 10/25 公告沒清掉，出發前再確認一次比較保險。</p>
-          <p class="warn"><strong>兩件先知道比較好的事：</strong>他的《Sail Away》系列在畫廊是以<strong>版數 69 的微噴輸出</strong>販售，不全是手繪原作 —— 首爾場是原作混印刷，原作靠厚塗的凸起認得出來，側看就知道。另外<strong>釜山場只有一層樓</strong>；首爾場在서촌有三層，含工作室復刻、紀錄片和兩個大型裝置，這裡很可能是精簡版，別照著首爾的心得期待。</p>
-        </div></li>
-        <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
-          <p class="optlead">就在新世界對面，過馬路就到</p>
+          <details class="ocard"><summary>워너 브롱크호스트 展<span class="tag alt">自己去</span></summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：그랜드조선 부산">MAP</a><a href="https://map.naver.com/p/search/%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：그랜드조선 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EA%B7%B8%EB%9E%9C%EB%93%9C%EC%A1%B0%EC%84%A0%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：그랜드조선 부산">KAKAO</a></span></p>
+              <p class="tip"><strong>《온 세상이 캔버스 / The Whole World's a Canvas》</strong> —— 南非裔、現居澳洲的 Werner Bronkhorst 亞洲首次個展，畫面裡總有小小的人在替風景上漆。藍色裂紋那件叫《CRACK》。</p>
+              <p class="tip">地點是 <strong>Grand Josun Busan 4 樓的 GROUNDSEESAW 釜山</strong>（해운대해변로 292），在海雲台沙灘<strong>西</strong>端、동백섬旁邊。<strong>吃完冷麵從民樂站搭 2 號線三站到동백역，再走 12 分鐘</strong>（門口到門口約 30 分鐘）；懶得走就叫車，從民樂洞直接過去約 15 分鐘。</p>
+              <p class="tip"><strong>10:00–19:00、18:00 最後入場</strong>，看完約 60 分鐘。<strong>₩18,000／人</strong>，四個人 ₩72,000。飯店不提供停車。</p>
+              <p class="tip"><strong>分頭走完全可行，而且比四個人一起更順。</strong>吃完冷麵在民樂站分開：想看展的搭三站到 동백역、走 12 分鐘進場；其他人搭一站到 Centum City 先開始逛。看完展從 동백역搭兩站就到 Centum City 會合 —— <strong>全程多花約 2.5 小時，但百貨五小時夠逛，不會有人在等</strong>。票 <strong>₩18,000 一個人</strong>，現場買，不用先訂。</p><p class="tip">最後入場 18:00，所以不用趕 13:00 這班 —— 百貨先逛一輪、15:00 再過去看，17:00 回來會合也成立。<strong>整天唯一的硬時間是 19:00 的晚餐</strong>，其他都可以滑。</p><p class="tip"><strong>展覽附近能逛的不多</strong>，那一帶是飯店和 Marine City 住宅區，不是商店街。想在附近多待的話只有 <strong>동백섬海岸步道</strong>（就在隔壁，平路一圈約 2 公里，有 APEC 누리마루，免費）—— 那是散步看海，不是逛街。真正的逛街主場是回程的新世界百貨。</p>
+              <p class="tip"><strong>10/23 已確認：官網展覽列表標「기간 연장（延長）」，展期 2026.05.22–2027.01.03。</strong>本來 10/25 就要結束，現在延到明年一月，<strong>你們 10/28 去沒問題</strong>。Google 上還看得到「runs until October 25」那種舊評論，不用理。</p>
+              <p class="warn"><strong>兩件先知道比較好的事：</strong>他的《Sail Away》系列在畫廊是以<strong>版數 69 的微噴輸出</strong>販售，不全是手繪原作 —— 首爾場是原作混印刷，原作靠厚塗的凸起認得出來，側看就知道。另外<strong>釜山場只有一層樓</strong>；首爾場在서촌有三層，含工作室復刻、紀錄片和兩個大型裝置，這裡很可能是精簡版，別照著首爾的心得期待。</p>
+            </div></details>
           <details class="ocard"><summary>APEC 나루공원 渡口公園</summary>
             <div class="obody">
               <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：APEC나루공원 부산">MAP</a><a href="https://map.naver.com/p/search/APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：APEC나루공원 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=APEC%EB%82%98%EB%A3%A8%EA%B3%B5%EC%9B%90%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：APEC나루공원 부산">KAKAO</a></span></p>
               <p><strong>水營江邊大路 93，就在新世界 Centum City 和電影殿堂正對面。24 小時、免費</strong>，Google 4.5／1,160。沿水營江的長條狀公園，有跑道和自行車道，人不多。有評論直接寫「beautiful foliage in the autumn」。</p>
               <p><strong>完全不用繞路</strong> —— 進百貨之前先走 20 分鐘，或逛累了出來透氣。<strong>10/28 日落 17:36</strong>，傍晚過去還有光，之後會點小燈。</p>
             </div></details>
+          <details class="ocard"><summary>ADoR 香水工房<span class="kr">어도르</span></summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Google Maps：프레젠씽 어도르 광안">MAP</a><a href="https://map.naver.com/p/search/%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Naver 地圖：프레젠씽 어도르 광안">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Kakao Map：프레젠씽 어도르 광안">KAKAO</a></span></p>
+            <p>水營區광안로49번길 74 一樓（PRESENTHING by ADoR）。<strong>迷你體驗 ₩5,000</strong> 可試 10 種香、<strong>不用預約</strong>；客製 10ml（100 種香選）₩15,000，兩瓶 ₩26,000。四個人玩迷你體驗才 ₩20,000。</p>
+            <p class="warn"><strong>12:00–19:00，這個時段你們本來都不在廣安里</strong> —— D2 整天海雲台、D3 十一點就往 Centum City、D4 影島南浦、D5 西面趕飛機，晚上回來也關了。<br>所以這是<strong>備案</strong>：下雨、遊艇取消、或哪天臨時不想跑遠的時候，從住的地方走路 15–20 分鐘就到。</p>
+            </div></details>
         </div></li>
         <li class="stop key"><div class="at">15:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">新世界百貨 Centum City<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：신세계백화점 센텀시티점">MAP</a><a href="https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：신세계백화점 센텀시티점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%84%BC%ED%85%80%EC%8B%9C%ED%8B%B0%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：신세계백화점 센텀시티점">KAKAO</a></span></div>
-          <p class="tip">金氏世界紀錄的全球最大百貨，<strong>這是 D3 的逛街主場</strong>。從展覽那邊的 동백역搭 2 號線兩站就到，平日 <strong>10:30–20:00</strong>，等於有 <strong>5 小時</strong>可以慢慢逛。逛完搭一站回民樂，19:00 晚餐剛好。</p>
+          <p class="tip">金氏世界紀錄的全球最大百貨，<strong>這是 D3 的逛街主場</strong>。從展覽那邊的 동백역搭 2 號線兩站、或從民樂站搭一站就到，平日 <strong>10:30–20:00</strong>，等於有 <strong>5 小時</strong>可以慢慢逛。逛完搭一站回民樂，19:00 晚餐剛好。</p>
           <p class="warn">退稅櫃檯比營業時間早收，下午就先去辦掉。</p>
         </div></li>
         <li class="stop eat"><div class="at">19:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">晚餐</div>
           <p class="tip">從住的地方走幾分鐘就到，是這趟最不用移動的一餐。</p>
           <div class="picks"><span class="ph">還沒決定</span><ol>
+            <li><b>撲通生魚片<i class="k">첨벙</i></b> <span class="sc">Naver 4.87／2,000</span> —— <b>隔一條巷子，走路兩三分鐘，是全清單離家最近的一家。</b>₩55,000 的套餐含生魚片＋天婦羅＋鮭魚飯捲，份量很大。<b class="sc">但不接受訂位、18:00 就客滿</b> —— 要吃就 17:15 到，等於百貨要早一小時離開</li>
             <li><b>廣安里 馬多羅斯生魚片<i class="k">마도로스횟집</i></b> <span class="sc">Kakao 4.8／289</span> —— <b>全清單韓國評分最高的一家</b>。落地窗正對廣安大橋，開到 24:00，一般餐廳直接點、不用像市場那樣自己挑魚殺價。<b>D2 和 D5 已經兩頓烤肉，這頓換海鮮比較不重複</b></li>
             <li><b>高夏順<i class="k">고하순</i></b> <span class="sc">Kakao 4.2／39</span> —— <b>韓國人也給高分</b>（Google 4.9／286），走路 <b>4 分鐘</b>、全清單最近。熟成黑豬、店員代烤，12:00–23:00 無休、可訂位。二樓沒景</li>
           </ol></div>
@@ -1649,25 +1690,13 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         </div></li>
       </ul>
 
-      <div class="sidenote">
-        <h4>波波草 · 華明生態公園<span class="kr">화명생태공원</span><span class="tag alt">想去才去</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Google Maps：화명생태공원">MAP</a><a href="https://map.naver.com/p/search/%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Naver 地圖：화명생태공원">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Kakao Map：화명생태공원">KAKAO</a></span></h4>
-        <p>北區落東江邊，<strong>釜山唯一成片的紅波波草</strong>（코키아／댑싸리），旁邊接著芒草園，一趟看兩種秋色。免費、24 小時開放。</p>
-        <p>2 號線從民樂站<strong>直達花明站不用轉車</strong>，但等於從線的一頭坐到另一頭，單程抓 50 分鐘。出站往江邊走 15–20 分鐘，懶的話站口叫計程車幾分鐘就到。</p>
-        <p class="warn"><strong>時間是賭注。</strong>10/09 有人在現場回報「已經很漂亮」，當地推薦的窗口是 10 月中～下旬 —— 你到的時候在後緣，可能是深鏽紅而不是鮮紅。沒有官方的紅期結束日，一般紅完兩三週就轉米褐。<strong>10/23 左右先搜「화명생태공원 댑싸리」看最新照片再決定。</strong></p>
-        <p>真要去就是<strong>用掉整個百貨的下午</strong>（來回加停留約 3 小時）。新世界可以挪到 D5，從西面搭 2 號線兩站到 Centum City。</p>
-      </div>
 
-      <div class="sidenote">
-        <h4>ADoR 香水工房<span class="kr">어도르</span><span class="tag alt">備案</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Google Maps：프레젠씽 어도르 광안">MAP</a><a href="https://map.naver.com/p/search/%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Naver 地圖：프레젠씽 어도르 광안">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%94%84%EB%A0%88%EC%A0%A0%EC%94%BD%20%EC%96%B4%EB%8F%84%EB%A5%B4%20%EA%B4%91%EC%95%88" target="_blank" rel="noopener" title="Kakao Map：프레젠씽 어도르 광안">KAKAO</a></span></h4>
-        <p>水營區광안로49번길 74 一樓（PRESENTHING by ADoR）。<strong>迷你體驗 ₩5,000</strong> 可試 10 種香、<strong>不用預約</strong>；客製 10ml（100 種香選）₩15,000，兩瓶 ₩26,000。四個人玩迷你體驗才 ₩20,000。</p>
-        <p class="warn"><strong>12:00–19:00，這個時段你們本來都不在廣安里</strong> —— D2 整天海雲台、D3 十一點就往 Centum City、D4 影島南浦、D5 西面趕飛機，晚上回來也關了。<br>所以這是<strong>備案</strong>：下雨、遊艇取消、或哪天臨時不想跑遠的時候，從住的地方走路 15–20 分鐘就到。</p>
-      </div>
     </div>
 
     <div class="day" data-l="4" id="d4" role="tabpanel" aria-labelledby="t4" hidden>
       <div class="dayhead">
         <span class="badge">4</span>
-        <div><span class="stamp">10.29 THU · 11:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-cable"/></svg>影島・南浦<span class="tmp">8–18°</span></h3></div>
+        <div><span class="stamp">10.29 THU · 11:00 出門</span><h3><svg class="ic" aria-hidden="true"><use href="#i-cable"/></svg>影島・南浦<span class="tmp">6–17°</span></h3></div>
         <p class="gist">由東往西走，最後停在南浦洞採買。影島先往南到太宗台滑索，再折回西北邊的白淺灘。這天點跟點之間都直接叫車，不轉公車地鐵。</p>
       </div>
       <ul class="route">
@@ -1678,12 +1707,12 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <button type="button" class="jump" data-sec="mt-food" data-tab="a6">影島有什麼<span class="ar">&rarr;</span></button>
         </div></li>
         <li class="stop opt"><div class="at free">看心情</div><div class="rail"></div><div class="cell">
-          <p class="optlead">中間這五站不排時間 —— 累了就砍，點開看細節</p>
+          <p class="optlead">看心情 · 不排時間 —— 到時候想去哪去哪，都不去也歐虧，點開看細節</p>
           <details class="ocard"><summary>太宗台跨海滑索<span class="tag">新開</span></summary>
             <div class="obody">
               <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Google Maps：태종대 오션플라잉 테마파크">MAP</a><a href="https://map.naver.com/p/search/%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Naver 地圖：태종대 오션플라잉 테마파크">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%83%9C%EC%A2%85%EB%8C%80%20%EC%98%A4%EC%85%98%ED%94%8C%EB%9D%BC%EC%9E%89%20%ED%85%8C%EB%A7%88%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener" title="Kakao Map：태종대 오션플라잉 테마파크">KAKAO</a></span></p>
             <p class="tip">태종대 오션플라잉 테마파크。<strong>從海女村只有 1.5 公里、叫車 5 分鐘</strong>，正好夾在海女村和白淺灘中間，不繞路。653 公尺跨海單程，滑到감지해변旁的下站，有接駁車載回出發點。<strong>₩20,000</strong>（10/6 重新開幕時從 ₩30,000 調降）。出發站在 4 樓，樓下是改名 Age 的海景咖啡廳，10:00–20:30 無休。</p>
-            <p class="warn">6 月因前業者欠繳使用費停業，影島區重新招標換人，<strong>10/6 才重開</strong> —— 你去的時候只營運三週，公告還在變：Threads 上寫滑索 09:15–17:15、午休 11:45–12:45，Google 標 10:30–19:00，兩邊對不起來。<strong>當天先打 051-404-0219 確認</strong>。<br><strong>風大會停開</strong>，最低體重 30 公斤（風強時門檻還會往上調）。10 月底釜山海風每小時 18 公里是常態，影島南端又是全市風最強的海岬之一 —— 撲空機率不低。沒開就直接往白淺灘，後面所有時間回到原本的 13:30／14:30／15:15／16:00。</p>
+            <p class="warn">6 月因前業者欠繳使用費停業，影島區重新招標換人，<strong>10/6 才重開</strong> —— 你去的時候只營運三週，公告還在變：Threads 上寫滑索 09:15–17:15、午休 11:45–12:45，Google 標 10:30–19:00，兩邊對不起來。<strong>當天先打 051-404-0219 確認</strong>。<br><strong>10/23 更新：Google 現在標 09:30–17:15</strong>，跟 Threads 那版（09:15–17:15）對得上，所以 10:30–19:00 那版是舊的 —— <strong>抓 17:15 收班</strong>，別排太晚。另有訪客提到公告寫「只開 週一、週三～週五」，<strong>你們 10/29 是週四，有開</strong>。<br><strong>風大會停開</strong>，最低體重 30 公斤（風強時門檻還會往上調）。10 月底釜山海風每小時 18 公里是常態，影島南端又是全市風最強的海岬之一 —— 撲空機率不低。沒開就直接往白淺灘，後面所有時間回到原本的 13:30／14:30／15:15／16:00。</p>
             </div></details>
           <details class="ocard"><summary>白淺灘文化村</summary>
             <div class="obody">
@@ -1703,12 +1732,19 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
             <p class="tip">纜車對岸那站走過去，127 公尺長、離海面 25 公尺，從岩南公園接到東섬小島。門票 ₩1,000，下車跟著指標走會看到小售票亭。</p>
             <p class="warn">9:00–17:30 關門，比纜車早很多。一趟纜車把公園和雲橋一起走完再下山。</p>
             </div></details>
-          <details class="ocard"><summary>北港親水公園・看鯊魚<span class="tag alt">應該沒有了</span></summary>
+          <details class="ocard"><summary>北港親水公園・看鯊魚<span class="tag alt">牠游走了</span></summary>
             <div class="obody">
               <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Google Maps：부산항 북항 친수공원">MAP</a><a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Naver 地圖：부산항 북항 친수공원">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%B6%80%EC%82%B0%ED%95%AD%20%EB%B6%81%ED%95%AD%20%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Kakao Map：부산항 북항 친수공원">KAKAO</a></span></p>
             <p class="tip">鯊魚「부캉이」<span class="kr">부산＋북항</span>，9/18 出現在人工水道，推測是六鰓鯊、3–4 公尺。從南浦洞搭 1 號線到釜山站兩站，6 號出口上二樓走空中步道約 10–15 分鐘。</p>
             <p class="tip">大約每 10–20 分鐘浮現一次。要站<strong>貼近水面的欄杆邊</strong>，別站高處 —— 反光加距離遠幾乎看不到。熱門點在電線標記「01E-수1~수3」附近，牠常在那迴轉。<strong>親水區晚上 6 點關閉 —— 加了滑索之後這站只剩 75 分鐘，看不到就別硬等，直接往南浦。</strong></p>
-            <p class="warn">出發前一兩天搜「부캉이」確認還在不在。官方 9/29 用船和水柱引導五小時沒成功，但牠隨時可能自己游走，單位也還在想辦法引牠出海 —— 到 10/29 很可能已經不在了。不在就跳過這站，行程照原本走。</p>
+            <p class="warn"><strong>牠已經游回海裡了 —— 這站等於取消。</strong>以下留著備查，萬一出發前又有人在北港看到再說。出發前一兩天搜「부캉이」確認。官方 9/29 用船和水柱引導五小時沒成功，但牠隨時可能自己游走，單位也還在想辦法引牠出海 —— 到 10/29 很可能已經不在了。不在就跳過這站，行程照原本走。</p>
+            </div></details>
+          <details class="ocard"><summary>波波草 · 華明生態公園<span class="kr">화명생태공원</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Google Maps：화명생태공원">MAP</a><a href="https://map.naver.com/p/search/%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Naver 地圖：화명생태공원">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%99%94%EB%AA%85%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" title="Kakao Map：화명생태공원">KAKAO</a></span></summary>
+            <div class="obody">
+              <p>北區落東江邊，<strong>釜山唯一成片的紅波波草</strong>（코키아／댑싸리），旁邊接著芒草園，一趟看兩種秋色。免費、24 小時開放。</p>
+              <p>2 號線從民樂站<strong>直達花明站不用轉車</strong>，但等於從線的一頭坐到另一頭，單程抓 50 分鐘。出站往江邊走 15–20 分鐘，懶的話站口叫計程車幾分鐘就到。<br><strong>它跟影島是反方向</strong> —— 在北區落東江邊，影島在南端。要從這天塞的話，<strong>等於換掉整個影島上午</strong>：早上先衝花明，下午直接去南浦洞，海女村、太宗台、白淺灘全部放掉。</p>
+              <p class="warn"><strong>時間是賭注。</strong>10/09 有人在現場回報「已經很漂亮」，當地推薦的窗口是 10 月中～下旬 —— 你到的時候在後緣，可能是深鏽紅而不是鮮紅。沒有官方的紅期結束日，一般紅完兩三週就轉米褐。<strong>10/23 左右先搜「화명생태공원 댑싸리」看最新照片再決定。</strong></p>
+              <p><strong>來回加停留約 3 小時</strong>。另一個塞法是放回 D3：那天下午本來就只有百貨一站，新世界可以挪到 D5（從西面搭 2 號線兩站到 Centum City）—— 但 D3 晚餐 19:00 就要回民樂洞，時間比較緊。</p>
             </div></details>
         </div></li>
         <li class="stop eat"><div class="at">17:45</div><div class="rail"></div><div class="cell">
@@ -1737,27 +1773,35 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <div class="nm2">樂天超市 光復店<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：롯데마트 광복점">MAP</a><a href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：롯데마트 광복점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8%20%EA%B4%91%EB%B3%B5%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：롯데마트 광복점">KAKAO</a></span></div>
           <p class="tip">營業到 23:00，2F 可退稅、記得帶護照。伴手禮一次掃完 —— 東西多就從門口叫車回民樂洞。</p>
         </div></li>
+        <li class="stop key"><div class="at free">睡前</div><div class="rail"></div><div class="cell">
+          <div class="nm2">今晚一定要做的事<span class="tag">設鬧鐘</span></div>
+          <p class="warn"><strong>設一個 09:00 的鬧鐘。明天（10/30）早上要搶老宅邸的位子。</strong><br>老宅邸<strong>只收當天預約、最晚用餐前 3 小時</strong> —— 要 12:30 的位子，<strong>9:30 前</strong>就得用 <strong>CatchTable</strong> 或 <strong>Naver</strong> 訂好。這是整趟最容易出包的一環：睡過頭就沒了。<br><strong>訂位要用台灣手機收 OTP</strong> —— 睡前確認台灣 SIM 還開著、簡訊漫遊沒關。</p>
+          <p class="tip"><strong>訂不到也不用慌，兩個退路：</strong><br>① 店家公告<strong>現場等超過兩組就能用 CatchTable 遠端候位</strong>，不必站在門口。<br>② 直接改去<strong>元祖西面牛排骨肉</strong>（Naver 4.88／2,557、開到隔天 01:00、不用訂位），在東川路 91-8，一樣在西面。</p>
+          <p class="tip"><strong>李在模披薩不用先訂</strong> —— 到店掃 QR 登記候位，平日約 40 分鐘起跳。你們 15:30 去，<strong>先登記再去逛咖啡街</strong>，號碼到了再回來拿，直接外帶上飛機。</p>
+          <p class="tip"><strong>順便今晚先做掉：</strong>行李整理好（明天 11:00 退房）、把要寄放的和要隨身的分開、退稅單收在一起、手機充飽。</p>
+        </div></li>
       </ul>
 
-      <div class="sidenote">
-        <h4>方案三 · 砍掉松島，影島慢慢走<span class="tag alt">我的建議</span></h4>
-        <p>上面那條是滿版，九站八小時，而且最後還要提戰利品。<strong>真正該砍的是松島纜車和龍宮雲橋</strong> —— 來回加上繞去西區的車程要兩小時，而你 D2 已經有 Luge 和天空膠囊、今天又有太宗台滑索，再加纜車是同類型的第四個。</p>
-        <p><strong>白淺灘留著。</strong>懸崖邊的老聚落、整排海景咖啡廳，是影島的招牌，離太宗台只有 15 分鐘，順路。砍了影島就只剩吃海鮮加玩滑索。</p>
-        <p class="tip">12:00 海女村 › 13:00 太宗台滑索 › 14:15 白淺灘（咖啡坐久一點）› 16:00 北港看鯊魚（還在才去）› 17:00 南浦洞 › Olive Young › 樂天超市</p>
-        <p>七站，南浦洞從一小時變兩小時多，動線也更乾淨 —— 影島由南往西北走完直接過影島大橋到南浦，不用再繞去西區。<strong>附帶好處：Pass 只剩 Luge 和滑索兩項，兩種 Pass 都不用買，單買更便宜。</strong></p>
-      </div>
     </div>
 
     <div class="day" data-l="5" id="d5" role="tabpanel" aria-labelledby="t5" hidden>
       <div class="dayhead">
         <span class="badge">5</span>
-        <div><span class="stamp">10.30 FRI · 11:00 退房</span><h3><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>西面・回程<span class="tmp">10–19°</span></h3></div>
+        <div><span class="stamp">10.30 FRI · 11:00 退房</span><h3><svg class="ic" aria-hidden="true"><use href="#i-cup"/></svg>西面・回程<span class="tmp">14–21°</span></h3></div>
         <p class="gist">西面剛好在往機場的路上。行李直接寄這裡，不用再回廣安里，省下約 40 分鐘。</p>
       </div>
       <ul class="route">
         <li class="stop"><div class="at">11:00</div><div class="rail"></div><div class="cell">
           <div class="nm2">退房 → 西面站寄行李<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EB%A9%B4%EC%97%AD" target="_blank" rel="noopener" title="Google Maps：서면역">MAP</a><a href="https://map.naver.com/p/search/%EC%84%9C%EB%A9%B4%EC%97%AD" target="_blank" rel="noopener" title="Naver 地圖：서면역">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%84%9C%EB%A9%B4%EC%97%AD" target="_blank" rel="noopener" title="Kakao Map：서면역">KAKAO</a></span></div>
-          <p class="tip">退房時間正好 11:00。走到廣安站 13 分鐘、行李多就叫車，2 號線直達西面約 25 分鐘。站內有置物櫃，客滿就改用行李寄放服務。</p>
+          <p class="tip">退房時間正好 11:00。走到廣安站 13 分鐘、行李多就叫車，2 號線直達西面約 25 分鐘。</p>
+          <details class="ocard"><summary>行李放哪裡 · 一主兩備</summary>
+            <div class="obody">
+              <p><strong>主要：西面站 B1 置物櫃 ——「162 格，全釜山最多的一站」。</strong>分兩處：<strong>靠近 2 號線轉乘樓梯</strong>，以及 <strong>13 號出口附近</strong>。兩處都看一下，一處滿不代表另一處滿。</p>
+              <p><strong>收費是 3 小時一個單位</strong>：小 ₩2,000／中 ₩3,000／大 ₩4,000／特大 ₩6,000。你們 11:30 放、17:30 拿＝<strong>6 小時＝2 個單位</strong>，所以大型一格 ₩8,000、特大一格 ₩12,000。<strong>四個人塞特大兩格（約 ₩24,000）比四格大型（₩32,000）省</strong>，先試試兩箱一格塞不塞得下。</p>
+              <p><strong>備案一：파크짐 서면시장 물品保管函</strong><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8C%8C%ED%81%AC%EC%A7%90%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%9C%EB%A9%B4%EC%97%AD%20%EC%84%9C%EB%A9%B4%EC%8B%9C%EC%9E%A5%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8" target="_blank" rel="noopener" title="Google Maps：파크짐플레이스 서면역 서면시장 물품보관함">MAP</a><a href="https://map.naver.com/p/search/%ED%8C%8C%ED%81%AC%EC%A7%90%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%9C%EB%A9%B4%EC%97%AD%20%EC%84%9C%EB%A9%B4%EC%8B%9C%EC%9E%A5%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8" target="_blank" rel="noopener" title="Naver 地圖：파크짐플레이스 서면역 서면시장 물품보관함">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%8C%8C%ED%81%AC%EC%A7%90%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4%20%EC%84%9C%EB%A9%B4%EC%97%AD%20%EC%84%9C%EB%A9%B4%EC%8B%9C%EC%9E%A5%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8" target="_blank" rel="noopener" title="Kakao Map：파크짐플레이스 서면역 서면시장 물품보관함">KAKAO</a></span><br>釜山鎮區西面路 56、서면시장裡，<strong>24 小時</strong>，070-8880-3377。地鐵櫃滿了就走過來，同一個街區。</p>
+              <p><strong>備案二：Little planet（人工寄放）</strong><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Little%20planet%20%EC%84%9C%EB%A9%B4%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Google Maps：Little planet 서면 부산">MAP</a><a href="https://map.naver.com/p/search/Little%20planet%20%EC%84%9C%EB%A9%B4%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Naver 地圖：Little planet 서면 부산">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=Little%20planet%20%EC%84%9C%EB%A9%B4%20%EB%B6%80%EC%82%B0" target="_blank" rel="noopener" title="Kakao Map：Little planet 서면 부산">KAKAO</a></span><br>Google <strong>4.9／105</strong>，<strong>10:00–20:30、週二公休</strong>（10/30 是週五，有開）。評論說「<strong>帶著行李箱和護照直接去就好</strong>，店員很親切」。它本身是做旅行吊牌的小店，藏在巷子裡、招牌不明顯。</p>
+              <p><strong>備案三（可能最好）：Park Jim 貯藏 파크짐</strong><br><strong>樂天百貨西面店旁走路三分鐘，24 小時、全年無休</strong>，Naver 198 則評論。<strong>自助式：自己設密碼，進門也要密碼（店家會給）。</strong><br>有台灣旅客 10/24 剛用過並寫了心得：<strong>三個人租 L 號一整天 ₩25,000</strong>（每人約台幣 190），<strong>L 號放得下三件行李箱＋三袋手提</strong>。他們那天下大雨，說「不用到處找寄放點又怕沒位置」。<br><strong>跟地鐵櫃比：</strong>地鐵櫃你們 6 小時要 ₩24,000–32,000，這家是<strong>一整天 ₩25,000 起</strong>，而且 24 小時、不必擔心客滿。四個人四箱的話抓 L 號一格再加一小格，或直接兩格。<br><strong>注意：</strong>「파크짐」在西面有不只一個點，另外有一家叫「파크짐 스토리지」的<strong>要先加入會員</strong>，有旅客卡在門口進不去。<strong>認「24 小時營業・연중무휴」和樂天百貨旁那個點。</strong></p>
+            </div></details>
         </div></li>
         <li class="stop key"><div class="at">12:30</div><div class="rail"></div><div class="cell">
           <div class="nm2">老宅邸 <span class="kr">올드맨션</span><span class="tag bk">要訂位</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Google Maps：올드맨션 전포">MAP</a><a href="https://map.naver.com/p/search/%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Naver 地圖：올드맨션 전포">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Kakao Map：올드맨션 전포">KAKAO</a></span></div>
@@ -1765,6 +1809,13 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="tip">田浦大路 209 番吉 17-6 一樓，<strong>店面有點難找</strong>。離田浦咖啡街走路兩分鐘。</p>
           <p class="warn"><strong>只收當天預約</strong>，最晚用餐前 3 小時 —— 要 12:30 的位子，早上 <strong>9:30 前</strong>就要用 CatchTable 或 Naver 訂好。15:00 休息到 17:00，12:30 這個時段剛好。</p>
           <p class="tip">訂不到也不用慌：店家公告說<strong>現場等超過兩組就能用 CatchTable 遠端候位</strong>，不必站在門口。一個人可以直接走進去，兩人以上才需要訂。六人以上要先打電話。</p>
+          <details class="ocard"><summary>備案：元祖西面牛排骨肉 Naver 4.88／2,557</summary>
+            <div class="obody">
+              <p class="olk"><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：원조서면소갈비살 본점">MAP</a><a href="https://map.naver.com/p/search/%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：원조서면소갈비살 본점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：원조서면소갈비살 본점">KAKAO</a></span></p>
+              <p><strong>釜山鎮區東川路 91-8 一樓。Naver 4.88／2,557 —— 分數和樣本都比老宅邸強一個等級</strong>（老宅邸 Kakao 只有 4.3／23）。主打 소갈비살（牛排骨肉），AI 摘要寫「用奶奶的食譜做出的深厚風味」，上過 SNL 김민교。</p>
+              <p><strong>最大的好處是沒有時間壓力 —— 開到隔天 01:00、不用搶當天預約。</strong>老宅邸那套「只收當天預約、最晚用餐前 3 小時、15:00 休息」是這趟最容易出包的一環，萬一早上 9:30 沒訂到，直接改來這家就好。</p>
+              <p><strong>取捨：</strong>老宅邸是熟成豬、店員全程幫烤、離田浦咖啡街兩分鐘；這家是牛排骨肉、份量重一點。D4 晚上剛吃過烤腸，中午再吃牛會比較膩 —— 想輕一點就留老宅邸。</p>
+            </div></details>
           <button type="button" class="jump" data-sec="mt-food" data-tab="a9">西面有什麼<span class="ar">&rarr;</span></button>
         </div></li>
         <li class="stop eat"><div class="at">14:00</div><div class="rail"></div><div class="cell">
@@ -1784,6 +1835,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <li class="stop key"><div class="at">20:50</div><div class="rail"></div><div class="cell">
           <div class="nm2">IT607 起飛<span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%80%ED%95%B4%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EA%B5%AD%EC%A0%9C%EC%84%A0" target="_blank" rel="noopener" title="Google Maps：김해국제공항 국제선">MAP</a><a href="https://map.naver.com/p/search/%EA%B9%80%ED%95%B4%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EA%B5%AD%EC%A0%9C%EC%84%A0" target="_blank" rel="noopener" title="Naver 地圖：김해국제공항 국제선">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EA%B9%80%ED%95%B4%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EA%B5%AD%EC%A0%9C%EC%84%A0" target="_blank" rel="noopener" title="Kakao Map：김해국제공항 국제선">KAKAO</a></span></div>
           <p class="tip">22:30 回到桃園。</p>
+          <p class="tip"><strong>接機已訂（KKday）</strong> —— 經濟型 7 人座、4 人 4 行李，送到民生東路三段 88 巷 1 號。班機延誤可免費等候，不用趕機捷末班車。</p>
         </div></li>
       </ul>
     </div>
@@ -1828,35 +1880,35 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     <h3><svg class="ic" aria-hidden="true"><use href="#i-bowl"/></svg>預計去吃<span class="cnt">8 定 · 2 未定</span></h3>
     <p class="psub">每天要吃的。有幾家可以挑的，候選都列在那一餐下面 —— <b>1</b> 是目前的第一順位。點右邊的連結可以跳到那一區的完整清單。</p>
       <div class="pday" style="--c:var(--peri)">
-        <div class="pdh"><b>D1</b><span class="pdd">10.26 一</span><span class="tmp">19–23°<i class="rn">雨</i></span></div>
+        <div class="pdh"><b>D1</b><span class="pdd">10.26 一</span><span class="tmp">18–21°<i class="rn">晨雨</i></span></div>
         <ul class="pml">
           <li><span class="pm">晚餐</span><div class="pb"><span class="pt">22:20</span><span class="psc">4.1</span><span class="pn">水邊最好豬肉湯飯<i>수변최고돼지국밥</i></span><span class="pfoot"><i class="pno">Kakao・1,037｜24 小時</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a5">廣安里・民樂洞美食<span class="ar">&rarr;</span></button></span></div></li>
         </ul>
       </div>
       <div class="pday" style="--c:var(--mint)">
-        <div class="pdh"><b>D2</b><span class="pdd">10.27 二</span><span class="tmp">16–21°</span></div>
+        <div class="pdh"><b>D2</b><span class="pdd">10.27 二</span><span class="tmp">15–21°<i class="rn">晴</i></span></div>
         <ul class="pml">
           <li><span class="pm">早餐</span><div class="pb"><span class="pt">08:40</span><span class="psc">3.9</span><span class="pn">All Sunday 貝果<i>올선데이</i></span><span class="pfoot"><i class="pno">Kakao・102｜外帶上 Luge</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a5">廣安里・民樂洞美食<span class="ar">&rarr;</span></button></span></div></li>
-          <li><span class="pm">午餐</span><div class="pb"><span class="pt">13:00</span><span class="psc">3.7</span><span class="pn">松亭 31cm 海鮮刀削麵<i>송정 31cm 해물칼국수</i></span><span class="pfoot"><i class="pno">Kakao・48｜吃完上海岸列車</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a3">松亭美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">三選一 · 依序</li><li class="on"><span class="o">1</span><span class="t"><b>松亭 31cm 海鮮刀削麵<i class="k">송정 31cm 해물칼국수</i></b><span class="s">Kakao 3.7／48</span><span class="w">吃完直接上海岸列車，零繞路</span></span></li><li><span class="o">2</span><span class="t"><b>機張市場吃螃蟹</b><span class="s">₩150,000–300,000／四人</span><span class="w">來回多 30 分鐘，晚上的烤肉要取消</span></span></li><li><span class="o">3</span><span class="t"><b>青沙浦烤貝</b><span class="s">동백하우스 Kakao 4.6／90</span><span class="w">先搭 14:00 列車再吃，天空膠囊要往後挪</span></span></li></ul></div></li>
+          <li><span class="pm">午餐</span><div class="pb"><span class="pt">13:00</span><span class="psc">4.6</span><span class="pn">青沙浦烤貝<i>JJ 扇貝／동백하우스 二選一</i></span><span class="pfoot"><i class="pno">松亭上車、青沙浦下車吃。原本的松亭刀削麵週二公休</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a3">松亭美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">四選一 · 依序</li><li class="on"><span class="o">1</span><span class="t"><b>JJ 扇貝<i class="k">제이제이가리비</i></b><span class="s">Naver 4.46／1,943 · Kakao 3.4／29</span><span class="w">可 Naver 訂位＋送鮑魚，開到 24:00。兩平台落差大</span></span></li><li class="on"><span class="o">2</span><span class="t"><b>冬柏之家<i class="k">청사포 동백하우스</i></b><span class="s">Kakao 4.6／90</span><span class="w">就在青沙浦站旁，下車不用走。22:00 關</span></span></li><li><span class="o">3</span><span class="t"><b>松亭 31cm 海鮮刀削麵<i class="k">송정 31cm 해물칼국수</i></b><span class="s">Kakao 3.7／48</span><span class="w">10/27 週二公休，這天吃不到</span></span></li><li><span class="o">4</span><span class="t"><b>機張市場吃螃蟹</b><span class="s">₩150,000–300,000／四人</span><span class="w">來回多 30 分鐘，晚上的烤肉要取消</span></span></li></ul></div></li>
           <li class="und"><span class="pm">晚餐</span><div class="pb"><span class="pt">19:00</span><span class="pn">還沒決定</span><span class="pfoot"><i class="pno">海雲台 · 醬蟹「紳士花蟹堂」兩邊都 4.8 領先</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a1">海雲台美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">五選一 · 醬蟹排前面</li><li><span class="o">1</span><span class="t"><b>紳士花蟹堂<i class="k">신사꽃게당</i></b><span class="s">Kakao 4.8／255</span><span class="w">醬蟹。Kakao 和 Google 都 4.8。The Bay 101 旁，開到 24:00</span></span></li><li><span class="o">2</span><span class="t"><b>HAEMAKKI 醬油蟹<i class="k">해마끼</i></b><span class="s">Naver 4.63／1,852</span><span class="w">醬蟹。블루리본認證。店員幫你拌蟹膏飯。週三休、21:30 打烊</span></span></li><li><span class="o">3</span><span class="t"><b>初一肉<i class="k">초일육</i></b><span class="s">Naver 4.93／4,564</span><span class="w">烤肉。「海雲台最高名聲的烤肉店」。離 The Bay 101 最近，可訂位</span></span></li><li><span class="o">4</span><span class="t"><b>草原河豚<i class="k">초원복국</i></b><span class="s">Kakao 4.2／89</span><span class="w">09:00 開、可訂位。Google 4.2／1,435 那家是대연점，不是這家</span></span></li><li><span class="o">5</span><span class="t"><b>錦秀河豚<i class="k">금수복국</i></b><span class="s">Naver 4.33／1.3 萬</span><span class="w">樣本最大、미쉐린 가이드 2026。24 小時無休，₩20,000–30,000</span></span></li></ul></div></li>
         </ul>
       </div>
       <div class="pday" style="--c:var(--butter)">
-        <div class="pdh"><b>D3</b><span class="pdd">10.28 三</span><span class="tmp">10–17°</span></div>
+        <div class="pdh"><b>D3</b><span class="pdd">10.28 三</span><span class="tmp">5–16°<i class="rn">驟冷</i></span></div>
         <ul class="pml">
           <li><span class="pm">午餐</span><div class="pb"><span class="pt">11:30</span><span class="psc">4.5</span><span class="pn">玉伊家冷麵刀削麵<i>옥이네밀면칼국수</i></span><span class="pfoot"><i class="pno">Kakao・274｜沒餃子，要排隊</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a5">廣安里・民樂洞美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">備案</li><li class="on"><span class="o">1</span><span class="t"><b>玉伊家冷麵刀削麵<i class="k">옥이네밀면칼국수</i></b><span class="s">Kakao 4.5／274</span><span class="w">麵最好、最便宜，但沒餃子沒海景</span></span></li><li><span class="o">2</span><span class="t"><b>東面式冷麵<i class="k">동면식밀면</i></b><span class="s">Kakao 3.6／133</span><span class="w">有一籠蒸餃＋窗外廣安大橋</span></span></li></ul></div></li>
-          <li class="und"><span class="pm">晚餐</span><div class="pb"><span class="pt">19:00</span><span class="pn">還沒決定</span><span class="pfoot"><i class="pno">「馬多羅斯生魚片」Kakao 4.8／289 領先</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a5">廣安里・民樂洞美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">二選一</li><li><span class="o">1</span><span class="t"><b>廣安里 馬多羅斯生魚片<i class="k">마도로스횟집</i></b><span class="s">4.8／289</span><span class="w">全清單最高，落地窗對廣安大橋，開到 24:00</span></span></li><li><span class="o">2</span><span class="t"><b>高夏順<i class="k">고하순</i></b><span class="s">4.2／39</span><span class="w">走 4 分鐘，全清單最近。熟成黑豬、店員代烤</span></span></li></ul></div></li>
+          <li class="und"><span class="pm">晚餐</span><div class="pb"><span class="pt">19:00</span><span class="pn">還沒決定</span><span class="pfoot"><i class="pno">「撲通생선회」Naver 4.87／2,000 領先，但要 17:15 到</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a5">廣安里・民樂洞美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">三選一</li><li><span class="o">1</span><span class="t"><b>撲通生魚片<i class="k">첨벙</i></b><span class="s">Naver 4.87／2,000</span><span class="w">走路兩三分鐘，最近的一家。但不能訂位、18:00 客滿，要 17:15 到</span></span></li><li><span class="o">2</span><span class="t"><b>廣安里 馬多羅斯生魚片<i class="k">마도로스횟집</i></b><span class="s">4.8／289</span><span class="w">全清單最高，落地窗對廣安大橋，開到 24:00</span></span></li><li><span class="o">3</span><span class="t"><b>高夏順<i class="k">고하순</i></b><span class="s">4.2／39</span><span class="w">走 4 分鐘，全清單最近。熟成黑豬、店員代烤</span></span></li></ul></div></li>
         </ul>
       </div>
       <div class="pday" style="--c:var(--peach)">
-        <div class="pdh"><b>D4</b><span class="pdd">10.29 四</span><span class="tmp">8–18°</span></div>
+        <div class="pdh"><b>D4</b><span class="pdd">10.29 四</span><span class="tmp">6–17°</span></div>
         <ul class="pml">
           <li><span class="pm">午餐</span><div class="pb"><span class="pt">12:00</span><span class="pn">影島海女村<i>영도 해녀촌</i></span><span class="pfoot"><i class="pno">看海況才開｜別點海膽</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a6">影島美食<span class="ar">&rarr;</span></button></span></div></li>
           <li><span class="pm">晚餐</span><div class="pb"><span class="pt">19:45</span><span class="psc">4.3</span><span class="pn">瘋狂烤腸<i>미친막창 본점</i></span><span class="pfoot"><i class="pno">Kakao・72｜光復路上，半半烤腸＋炒飯</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a8">南浦洞美食<span class="ar">&rarr;</span></button></span><ul class="palt"><li class="hd">備案</li><li class="on"><span class="o">1</span><span class="t"><b>瘋狂烤腸 本店<i class="k">미친막창</i></b><span class="s">Kakao 4.3／72</span><span class="w">光復路 16-2，14:30–02:00。店家代烤、半半烤腸＋炒飯</span></span></li><li><span class="o">2</span><span class="t"><b>富平罐頭市場 夜市<i class="k">깡통시장</i></b><span class="s">19:30–24:00</span><span class="w">吃不下一整桌的話，改成邊逛邊吃</span></span></li></ul></div></li>
         </ul>
       </div>
       <div class="pday" style="--c:var(--rose)">
-        <div class="pdh"><b>D5</b><span class="pdd">10.30 五</span><span class="tmp">10–19°</span></div>
+        <div class="pdh"><b>D5</b><span class="pdd">10.30 五</span><span class="tmp">14–21°</span></div>
         <ul class="pml">
           <li><span class="pm">午餐</span><div class="pb"><span class="pt">12:00</span><span class="psc">4.3</span><span class="pn">老宅邸<i>올드맨션</i></span><span class="pfoot"><i class="pno">Kakao・23｜當天早上訂位</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a9">西面美食<span class="ar">&rarr;</span></button></span></div></li>
           <li><span class="pm">外帶</span><div class="pb"><span class="pt">15:30</span><span class="psc">3.5</span><span class="pn">李在模披薩<i>이재모피자</i></span><span class="pfoot"><i class="pno">Kakao・141｜帶上飛機</i><button type="button" class="jump pgo" data-sec="mt-food" data-tab="a9">西面美食<span class="ar">&rarr;</span></button></span></div></li>
@@ -1989,9 +2041,9 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
       <div class="grp">
         <p class="glab">麵食<span class="n">1</span></p>
         <ul class="eats">
-          <li><div class="top"><span class="fn">松亭 31cm 海鮮刀削麵</span><span class="kr">송정 31cm 해물칼국수</span><span class="kind">刀削麵</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Google Maps：송정 31cm 해물칼국수">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Naver 地圖：송정 31cm 해물칼국수">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Kakao Map：송정 31cm 해물칼국수">KAKAO</a></span></div>
+          <li><div class="top"><span class="fn">松亭 31cm 海鮮刀削麵</span><span class="kr">송정 31cm 해물칼국수</span><span class="slot alt">D2 週二休</span><span class="kind">刀削麵</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Google Maps：송정 31cm 해물칼국수">MAP</a><a href="https://map.naver.com/p/search/%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Naver 地圖：송정 31cm 해물칼국수">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%86%A1%EC%A0%95%2031cm%20%ED%95%B4%EB%AC%BC%EC%B9%BC%EA%B5%AD%EC%88%98" target="_blank" rel="noopener" title="Kakao Map：송정 31cm 해물칼국수">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">3.7</b><i class="src">Kakao・48 則</i></span><span class="g"><b class="sc">4.3</b><i class="src">Google・583 則</i></span></p>
-          <p class="hrs"><span class="rl">營業</span>11:00–21:00 · ₩10,000–20,000</p>
+          <p class="hrs"><span class="rl">營業</span>11:00–21:00 · <strong>週二公休</strong> · ₩10,000–20,000</p>
           <p class="note">海鮮鮮甜、份量大。Luge 玩完搭車過來剛好接上午餐。</p></li>
         </ul>
       </div>
@@ -1999,11 +2051,19 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     </div>
 
     <div class="area" data-l="2" id="f4" role="tabpanel" aria-labelledby="a4" hidden>
-      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-shell"/></svg><h3>青沙浦</h3><span class="cnt">2 家</span>
+      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-shell"/></svg><h3>青沙浦</h3><span class="cnt">4 家</span>
         <p class="where">海岸列車中段的漁村，雙子燈塔和天空步道都在這。</p></div>
       <div class="grp">
         <p class="glab">生魚片・海鮮<span class="n">1</span></p>
         <ul class="eats">
+          <li><div class="top"><span class="fn">JJ 扇貝 青沙浦本店</span><span class="kr">제이제이가리비 청사포본점</span><span class="slot alt">兩平台落差大</span><span class="kind">烤貝</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EC%9D%B4%EC%A0%9C%EC%9D%B4%EA%B0%80%EB%A6%AC%EB%B9%84%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：제이제이가리비 청사포본점">MAP</a><a href="https://map.naver.com/p/search/%EC%A0%9C%EC%9D%B4%EC%A0%9C%EC%9D%B4%EA%B0%80%EB%A6%AC%EB%B9%84%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：제이제이가리비 청사포본점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%A0%9C%EC%9D%B4%EC%A0%9C%EC%9D%B4%EA%B0%80%EB%A6%AC%EB%B9%84%20%EC%B2%AD%EC%82%AC%ED%8F%AC%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：제이제이가리비 청사포본점">KAKAO</a></span></div>
+          <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.46</b><i class="src">Naver・1,943 則</i></span><span class="g"><b class="sc">3.4</b><i class="src">Kakao・29</i></span></p>
+          <p class="hrs"><span class="rl">營業</span>開到 24:00</p>
+          <p class="note"><strong>青沙浦路 139-4。兩個平台差很多，要自己判斷：Naver 4.46／1,943，但 Kakao 只有 3.4／29。</strong><br>Kakao 那 29 則太少、不能當定論；Naver 的 1,943 則裡包含部落格和收據評論，也會灌水。<strong>同一條街的 동백하우스是 Kakao 4.6／90</strong> —— 但我們沒有它的 Naver 分數，拿 JJ 的 Naver 比它的 Kakao 是不公平的比較（就是我在初一肉那家犯過的錯）。<br><strong>JJ 的確定優勢：可以用 Naver 訂位、有送兩顆鮑魚的券、開到 24:00</strong>（동백하우스 22:00 就關）。Naver 的 AI 摘要寫「신선함이 살아있는 조개구이의 정석」（鮮度還活著的烤貝典範）。<br><strong>可以用 Naver 直接訂位（N 예약），而且有券：전복 2미 or 음료수 1캔</strong>（送兩顆鮑魚或一罐飲料）—— 訂位時記得把券領下來。<br>一盤是扇貝、蛤蜊、鮑魚、金針菇、豆腐鋪滿整個烤盤，中間放起司，四個人剛好。<strong>開到 22:00</strong>，不是只做午餐。</p></li>
+          <li><div class="top"><span class="fn">青沙浦 冬柏之家</span><span class="kr">청사포 동백하우스</span><span class="slot alt">離車站最近</span><span class="kind">烤貝</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EB%8F%99%EB%B0%B1%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener" title="Google Maps：청사포 동백하우스">MAP</a><a href="https://map.naver.com/p/search/%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EB%8F%99%EB%B0%B1%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener" title="Naver 地圖：청사포 동백하우스">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EB%8F%99%EB%B0%B1%ED%95%98%EC%9A%B0%EC%8A%A4" target="_blank" rel="noopener" title="Kakao Map：청사포 동백하우스">KAKAO</a></span></div>
+          <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.6</b><i class="src">Kakao・90 則</i></span></p>
+          <p class="hrs"><span class="rl">營業</span>開到 22:00</p>
+          <p class="note"><strong>青沙浦路128番吉 8 —— 就在藍線公園青沙浦站旁邊，下車幾乎不用走。</strong>Kakao 4.6／90，是這條街 Kakao 最高的。照片看得到烤扇貝、蝦、魚片，還有一鍋在烤盤中央煮的拉麵。<br><strong>跟 JJ 的取捨：</strong>這家離車站最近、Kakao 分數最高，但<strong>22:00 就關、沒查到能不能訂位</strong>；JJ 開到 24:00、可以 Naver 訂位送鮑魚，但 Kakao 只有 3.4／29。<strong>兩家都在同一條街，走路幾分鐘，當天看哪家有位就好。</strong></p></li>
           <li><div class="top"><span class="fn">青沙浦烤貝類一條街</span><span class="kr">청사포 조개구이</span><span class="kind">海鮮</span><span class="slot alt">看時間</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener" title="Google Maps：청사포 조개구이">MAP</a><a href="https://map.naver.com/p/search/%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener" title="Naver 地圖：청사포 조개구이">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%B2%AD%EC%82%AC%ED%8F%AC%20%EC%A1%B0%EA%B0%9C%EA%B5%AC%EC%9D%B4" target="_blank" rel="noopener" title="Kakao Map：청사포 조개구이">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.6</b><i class="src">동백하우스・Kakao 90 則</i></span><span class="g"><b class="sc">4.5</b><i class="src">청미가・Kakao 129 則</i></span></p>
           <p class="hrs none"><span class="rl">營業</span>未確認</p>
@@ -2023,7 +2083,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     </div>
 
     <div class="area" data-l="1" id="f5" role="tabpanel" aria-labelledby="a5" hidden>
-      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-bridge"/></svg><h3>廣安里・民樂洞</h3><span class="cnt">25 家</span>
+      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-bridge"/></svg><h3>廣安里・民樂洞</h3><span class="cnt">26 家</span>
         <p class="where">住的地方就在民樂洞，這區大多走路或幾分鐘車程就到。豬肉湯飯有兩家 24 小時的。</p></div>
       <div class="grp">
         <p class="glab">湯飯・湯鍋<span class="n">3</span></p>
@@ -2047,7 +2107,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
         <ul class="eats">
           <li><div class="top"><span class="fn">玉伊家 小麥冷麵刀削麵</span><span class="kr">옥이네밀면칼국수</span><span class="slot">確定</span><span class="kind">冷麵</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%A4%ED%82%A4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：옥이네밀면칼국수 민락동">MAP</a><a href="https://map.naver.com/p/search/%EC%98%A4%ED%82%A4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：옥이네밀면칼국수 민락동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%A4%ED%82%A4%EB%84%A4%EB%B0%80%EB%A9%B4%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%AF%BC%EB%9D%BD%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：옥이네밀면칼국수 민락동">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.5</b><i class="src">Kakao・274 則</i></span><span class="g"><b class="sc">4.4</b><i class="src">Google・261 則</i></span></p>
-          <p class="hrs"><span class="rl">營業</span>11:00–21:00 · ₩1,000–10,000</p>
+          <p class="hrs"><span class="rl">營業</span>11:00–14:50 / 16:00–21:00 · <strong>週日公休</strong> · ₩1,000–10,000</p>
           <p class="note"><strong>民樂路 13 號。Kakao 4.5／274 —— 比東面式（3.6／133）高快一分，評分人數還多一倍。</strong>同時做밀면和칼국수兩種麵。照片看得到물밀면（清湯）、비빔밀면（紅醬拌）和撒滿黃豆粉的那碗，豬肉片給得很大方、配滷蛋。<strong>兩個缺點：沒有海景，也沒有餃子。</strong>菜單只有 밀면 和 칼국수 兩種麵（門口招牌就寫這兩個字），店在巷子裡不是海邊第一排。Google 的訪客重點是「份量十足、價格實惠」「老闆很親切」，還有一條是<strong>「午餐時段通常需要排隊」</strong> —— 你們 11:30 到剛好是尖峰起點。<br>兩邊罕見地一致（Kakao 4.5／274、Google 4.4／261），<strong>這家的分數是真的</strong>，不是哪一邊的偏差。想吃最好的一碗麵選這家，想要蒸餃＋廣安大橋選東面式。</p></li>
           <li><div class="top"><span class="fn">東面式冷麵</span><span class="kr">동면식밀면</span><span class="slot alt">備案</span><span class="kind">冷麵</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%99%EB%A9%B4%EC%8B%9D%EB%B0%80%EB%A9%B4%20%EA%B4%91%EC%95%88%EB%A6%AC" target="_blank" rel="noopener" title="Google Maps：동면식밀면 광안리">MAP</a><a href="https://map.naver.com/p/search/%EB%8F%99%EB%A9%B4%EC%8B%9D%EB%B0%80%EB%A9%B4%20%EA%B4%91%EC%95%88%EB%A6%AC" target="_blank" rel="noopener" title="Naver 地圖：동면식밀면 광안리">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%8F%99%EB%A9%B4%EC%8B%9D%EB%B0%80%EB%A9%B4%20%EA%B4%91%EC%95%88%EB%A6%AC" target="_blank" rel="noopener" title="Kakao Map：동면식밀면 광안리">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">3.6</b><i class="src">Kakao・133 則</i></span><span class="g"><b class="sc">4.8</b><i class="src">Google・907 則</i></span></p>
@@ -2087,6 +2147,10 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
           <p class="rate"><span class="rl">評分</span><span class="g"><i class="src">還沒查到公開評分 —— 點上方 KAKAO</i></span></p>
           <p class="hrs"><span class="rl">營業</span>未確認</p>
           <p class="note"><strong>水營區民樂路6番吉 20 號一樓，走路就到。</strong>烤<strong>排骨肉</strong>（갈비살）—— 釜山賣這個的餐廳比較少，因為很費刀工。肉 Q 彈多汁，吃完還能啃骨頭。電話 0507-1437-1684。<strong>這是這一區唯一的排骨選項</strong>，跟高夏順（熟成黑豬）、水邊王豬腳（豬腳）剛好不重複。</p></li>
+          <li><div class="top"><span class="fn">撲通生魚片 本店</span><span class="kr">첨벙</span><span class="slot alt">走路兩三分鐘</span><span class="kind">生魚片</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%A8%EB%B2%99%20%EB%AF%BC%EB%9D%BD%EB%A1%9C33%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Google Maps：첨벙 민락로33번길">MAP</a><a href="https://map.naver.com/p/search/%EC%B2%A8%EB%B2%99%20%EB%AF%BC%EB%9D%BD%EB%A1%9C33%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Naver 地圖：첨벙 민락로33번길">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%B2%A8%EB%B2%99%20%EB%AF%BC%EB%9D%BD%EB%A1%9C33%EB%B2%88%EA%B8%B8" target="_blank" rel="noopener" title="Kakao Map：첨벙 민락로33번길">KAKAO</a></span></div>
+          <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.87</b><i class="src">Naver・2,000 則</i></span><span class="g"><b class="sc">4.5</b><i class="src">Google・57</i></span></p>
+          <p class="hrs"><span class="rl">營業</span>17:00–01:00 · 天天開 · <strong>不接受訂位</strong></p>
+          <p class="note"><strong>民樂路33番吉 16 —— 跟你們住的民樂路34番吉 27 隔一條巷子，走路兩三分鐘。Naver 4.87／2,000 則。</strong><br><strong>最大的坑：不接受訂位，而且六點就客滿。</strong>評論一致說「18:00 到已經很擠、我們是最後一桌」，飯店建議 <strong>17:00–17:15 到</strong>；也有人說等了 40 分鐘，最慘的一則寫等了四小時。<br>兩三人份的生魚片套餐約 <strong>₩55,000</strong>，份量被形容成「massive，空腹再去」。套餐含生魚片、天婦羅、鮭魚紫菜飯捲（裡面包炸蝦和塔塔醬），還附一碗泡麵（想吃時跟店員說，會幫你加鵪鶉蛋和金針菇）。<strong>菜單只有韓文</strong>，但店員會簡單英文，也有人說拿得到英文菜單。吃法是用海苔包著生魚片配各種醬料，店員會教。<br><strong>西面전포也有分店</strong>（서전로47번길 46，Google 4.9／120，17:00–24:00）—— 但你們 D5 17:30 就要去機場，來不及。</p></li>
           <li><div class="top"><span class="fn">廣安里 Madoros 生魚片</span><span class="kr">광안리 마도로스횟집</span><span class="slot alt">韓國人 4.8</span><span class="kind">生魚片</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B4%91%EC%95%88%EB%A6%AC%20%EB%A7%88%EB%8F%84%EB%A1%9C%EC%8A%A4%ED%9A%9F%EC%A7%91" target="_blank" rel="noopener" title="Google Maps：광안리 마도로스횟집">MAP</a><a href="https://map.naver.com/p/search/%EA%B4%91%EC%95%88%EB%A6%AC%20%EB%A7%88%EB%8F%84%EB%A1%9C%EC%8A%A4%ED%9A%9F%EC%A7%91" target="_blank" rel="noopener" title="Naver 地圖：광안리 마도로스횟집">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EA%B4%91%EC%95%88%EB%A6%AC%20%EB%A7%88%EB%8F%84%EB%A1%9C%EC%8A%A4%ED%9A%9F%EC%A7%91" target="_blank" rel="noopener" title="Kakao Map：광안리 마도로스횟집">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.8</b><i class="src">Kakao・289 則</i></span></p>
           <p class="hrs"><span class="rl">營業</span>開到 24:00</p>
@@ -2212,11 +2276,15 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     </div>
 
     <div class="area" data-l="4" id="f8" role="tabpanel" aria-labelledby="a8" hidden>
-      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-hotteok"/></svg><h3>南浦洞</h3><span class="cnt">3 家</span>
+      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-hotteok"/></svg><h3>南浦洞</h3><span class="cnt">4 家</span>
         <p class="where">國際市場、富平罐頭市場、BIFF 廣場連成一片，Olive Young 南浦 Town 店也在這。</p></div>
       <div class="grp">
         <p class="glab">麵食<span class="n">1</span></p>
         <ul class="eats">
+          <li><div class="top"><span class="fn">洪笑豬腳 南浦洞</span><span class="kr">홍소족발 남포동</span><span class="kind">豬腳</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%99%8D%EC%86%8C%EC%A1%B1%EB%B0%9C%20%EB%82%A8%ED%8F%AC%EB%8F%99" target="_blank" rel="noopener" title="Google Maps：홍소족발 남포동">MAP</a><a href="https://map.naver.com/p/search/%ED%99%8D%EC%86%8C%EC%A1%B1%EB%B0%9C%20%EB%82%A8%ED%8F%AC%EB%8F%99" target="_blank" rel="noopener" title="Naver 地圖：홍소족발 남포동">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%ED%99%8D%EC%86%8C%EC%A1%B1%EB%B0%9C%20%EB%82%A8%ED%8F%AC%EB%8F%99" target="_blank" rel="noopener" title="Kakao Map：홍소족발 남포동">KAKAO</a></span></div>
+          <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.1</b><i class="src">Google・625 則</i></span></p>
+          <p class="hrs"><span class="rl">營業</span>12:00–23:00 · 天天開</p>
+          <p class="note"><strong>光復路 21-2 —— 跟瘋狂烤腸（16-2）同一條街，走幾步就到。</strong>051-257-2575。韓式豬腳跟台式完全不同概念：不油膩、皮 Q。<strong>點「半半」最划算</strong> —— 一半原味（띠뜻한／醬燉）一半冷盤辣味，評論普遍說辣的那半更好吃、原味那半軟嫩。可以配冷麵。<br><strong>西面也有分店</strong>（中央大路691番吉 44，Google 4.1／335，11:30–23:00）。<br>店員英文有限，帶翻譯 App。如果 D4 那天不想吃內臟，這是同一條街上的替代。</p></li>
           <li><div class="top"><span class="fn">瘋狂烤腸 本店</span><span class="kr">미친막창 본점</span><span class="kind">烤腸</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Google Maps：미친막창 본점 광복로">MAP</a><a href="https://map.naver.com/p/search/%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Naver 地圖：미친막창 본점 광복로">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%AF%B8%EC%B9%9C%EB%A7%89%EC%B0%BD%20%EB%B3%B8%EC%A0%90%20%EA%B4%91%EB%B3%B5%EB%A1%9C" target="_blank" rel="noopener" title="Kakao Map：미친막창 본점 광복로">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.3</b><i class="src">Kakao・72 則</i></span><span class="g"><b class="sc">4.7</b><i class="src">Google・184 則</i></span></p>
           <p class="hrs"><span class="rl">營業</span>14:30–02:00 · 天天開</p>
@@ -2240,7 +2308,7 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
     </div>
 
     <div class="area" data-l="5" id="f9" role="tabpanel" aria-labelledby="a9" hidden>
-      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-meat"/></svg><h3>西面</h3><span class="cnt">5 家</span>
+      <div class="areahd"><svg class="ic" aria-hidden="true"><use href="#i-meat"/></svg><h3>西面</h3><span class="cnt">6 家</span>
         <p class="where">最後一天的主場，行李也寄在這一站。</p></div>
       <div class="grp">
         <p class="glab">湯飯・湯鍋<span class="n">1</span></p>
@@ -2254,9 +2322,13 @@ details.sidenote[open] .sbody{animation:softIn .32s ease}
       <div class="grp">
         <p class="glab">燒肉・炸物<span class="n">2</span></p>
         <ul class="eats">
+          <li><div class="top"><span class="fn">元祖西面牛排骨肉 本店</span><span class="kr">원조서면소갈비살 본점</span><span class="slot alt">Naver 最高分</span><span class="kind">牛排骨肉</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Google Maps：원조서면소갈비살 본점">MAP</a><a href="https://map.naver.com/p/search/%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Naver 地圖：원조서면소갈비살 본점">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%9B%90%EC%A1%B0%EC%84%9C%EB%A9%B4%EC%86%8C%EA%B0%88%EB%B9%84%EC%82%B4%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener" title="Kakao Map：원조서면소갈비살 본점">KAKAO</a></span></div>
+          <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.88</b><i class="src">Naver・2,557 則</i></span></p>
+          <p class="hrs"><span class="rl">營業</span>開到隔天 01:00</p>
+          <p class="note"><strong>釜山鎮區東川路 91-8 一樓。Naver 4.88／2,557 則 —— 這是全清單分數最高、樣本又夠大的一家。</strong>AI 摘要：「할머니 레시피로 완성된 깊은 풍미」（用奶奶的食譜做出的深厚風味）。上過 SNL 김민교 的節目。<br>主打<strong>소갈비살（牛排骨肉）</strong>，不是豬 —— 照片是一大盤帶油花的牛肉鋪滿蒜頭和香草。<strong>開到隔天 01:00</strong>，完全沒有時間壓力。<br><strong>跟老宅邸的取捨：</strong>老宅邸是熟成豬、Kakao 只有 4.3／23，而且<strong>只收當天預約、15:00–17:00 休息</strong>，你們必須卡 12:30 那一檔。這家是牛、分數和樣本都強、時間自由，但 D5 中午吃牛排骨會比較重。</p></li>
           <li><div class="top"><span class="fn">老宅邸</span><span class="kr">올드맨션</span><span class="slot">確定</span><span class="kind">熟成豬</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Google Maps：올드맨션 전포">MAP</a><a href="https://map.naver.com/p/search/%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Naver 地圖：올드맨션 전포">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EC%98%AC%EB%93%9C%EB%A7%A8%EC%85%98%20%EC%A0%84%ED%8F%AC" target="_blank" rel="noopener" title="Kakao Map：올드맨션 전포">KAKAO</a></span></div>
           <p class="rate"><span class="rl">評分</span><span class="g"><b class="sc">4.3</b><i class="src">Kakao・23 則</i></span><span class="g"><b class="sc">4.9</b><i class="src">Google・1,101 則</i></span></p>
-          <p class="hrs"><span class="rl">營業</span>11:30–15:00 / 17:00–22:30</p>
+          <p class="hrs"><span class="rl">營業</span>11:30–15:00 / 17:00–22:30（<strong>週五到 23:00</strong>）</p>
           <p class="note">田浦大路 209 番吉。熟成五花和梅花各 ₩10,000／110g，兩人套餐 ₩58,000。店員幫烤、小菜多、平板點餐。平日 11:30–15:00、17:00–22:30，中間休息兩小時。CatchTable 可訂位。</p></li>
           <li><div class="top"><span class="fn">釜山宅烤肉</span><span class="kr">부산댁</span><span class="kind">烤肉</span><span class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%80%EC%82%B0%EC%A7%91%20%EC%84%9C%EB%A9%B4" target="_blank" rel="noopener" title="Google Maps：부산집 서면">MAP</a><a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EC%A7%91%20%EC%84%9C%EB%A9%B4" target="_blank" rel="noopener" title="Naver 地圖：부산집 서면">NAVER</a><a href="https://m.map.kakao.com/actions/searchView?q=%EB%B6%80%EC%82%B0%EC%A7%91%20%EC%84%9C%EB%A9%B4" target="_blank" rel="noopener" title="Kakao Map：부산집 서면">KAKAO</a></span></div>
           <p class="rate none"><span class="rl">評分</span>未查到公開數據 —— 點上方 KAKAO 看即時星等</p>
